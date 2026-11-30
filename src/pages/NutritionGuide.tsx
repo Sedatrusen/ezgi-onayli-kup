@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet-async';
 import { ArrowRight, Clock, Search } from 'lucide-react';
 import { blogPosts } from '../data/posts';
+import { SEO } from '../components/SEO';
+import { SITE_CONFIG, buildCanonicalUrl, buildBreadcrumbSchema } from '../config/site';
 
 type Category = 'hepsi' | 'yazı' | 'video' | 'rehber';
 
@@ -32,10 +33,26 @@ export const NutritionGuide: React.FC = () => {
 
   return (
     <>
-      <Helmet>
-        <title>Beslenme Rehberi | Diyetisyen Ezgi Onaylı Küp</title>
-        <meta name="description" content="Bilimsel temelli beslenme yazıları, rehberler ve videolar. Akdeniz tipi beslenme, yeme davranışı, sürdürülebilir kilo yönetimi ve daha fazlası." />
-      </Helmet>
+      <SEO
+        title="Beslenme Rehberi & Diyetisyen Yazıları | Dyt. Ezgi Onaylı Küp"
+        description="Yalova Diyetisyen Ezgi Onaylı Küp'ten bilimsel temelli beslenme yazıları: Akdeniz tipi beslenme, yeme davranışı, günlük su ihtiyacı, protein kaynakları ve sürdürülebilir beslenme."
+        path="/beslenme-rehberi"
+        keywords="beslenme rehberi, diyetisyen yazıları, akdeniz tipi beslenme, yeme davranışı, sürdürülebilir beslenme, yalova diyetisyen blog"
+        schemas={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Blog',
+            name: 'Diyetisyen Ezgi Onaylı Küp — Beslenme Rehberi',
+            url: buildCanonicalUrl('/beslenme-rehberi'),
+            inLanguage: 'tr-TR',
+            author: { '@id': `${SITE_CONFIG.siteUrl}/#person` },
+          },
+          buildBreadcrumbSchema([
+            { name: 'Ana Sayfa', path: '/' },
+            { name: 'Beslenme Rehberi', path: '/beslenme-rehberi' },
+          ]),
+        ]}
+      />
 
       <header className="page-header">
         <div className="container">
@@ -102,7 +119,7 @@ export const NutritionGuide: React.FC = () => {
                 >
                   <Link to={`/beslenme-rehberi/${post.slug}`} className="guide-card__img-link" aria-label={post.title}>
                     <div className="guide-card__img">
-                      <img src={post.image} alt={post.imageAlt} />
+                      <img src={post.image} alt={post.imageAlt} loading="lazy" decoding="async" />
                       <span className="guide-card__cat-badge">{post.category}</span>
                     </div>
                   </Link>

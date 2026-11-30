@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import { Helmet } from 'react-helmet-async';
 import { MapPin, Phone, Mail, MessageCircle, ExternalLink, Clock } from 'lucide-react';
+import { SEO } from '../components/SEO';
+import { buildMedicalBusinessSchema, buildBreadcrumbSchema } from '../config/site';
 
 export const Contact: React.FC = () => {
   const [form, setForm] = useState({
@@ -35,25 +36,19 @@ export const Contact: React.FC = () => {
 
   return (
     <>
-      <Helmet>
-        <title>İletişim | Diyetisyen Ezgi Onaylı Küp</title>
-        <meta name="description" content="Diyetisyen Ezgi Onaylı Küp ile iletişime geçin. Yüz yüze Yalova kliniği veya online danışmanlık hakkında bilgi talep edin." />
-        <script type="application/ld+json">{JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "MedicalBusiness",
-          "name": "Diyetisyen Ezgi Onaylı Küp",
-          "description": "Beslenme danışmanlığı — yüz yüze ve online",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Bağlarbaşı Mah. Başçılar Sok. No:1 Daire:9 (Life 226)",
-            "addressLocality": "Yalova",
-            "addressCountry": "TR"
-          },
-          "telephone": "+905542090903",
-          "email": "dytezgionayli@gmail.com",
-          "url": "https://ezgionaylikup.com"
-        })}</script>
-      </Helmet>
+      <SEO
+        title="İletişim & Randevu — Yalova Diyetisyen Kliniği | Dyt. Ezgi Onaylı Küp"
+        description="Yalova Diyetisyen Ezgi Onaylı Küp iletişim ve randevu: Bağlarbaşı Mah. Başçılar Sok. No:1 Daire:9 (Life 226) Yalova Merkez. Telefon, WhatsApp ve online danışmanlık başvurusu."
+        path="/iletisim"
+        keywords="yalova diyetisyen randevu, yalova diyetisyen telefon, yalova diyetisyen adres, life 226 yalova diyetisyen, ezgi onaylı küp iletişim"
+        schemas={[
+          buildMedicalBusinessSchema(),
+          buildBreadcrumbSchema([
+            { name: 'Ana Sayfa', path: '/' },
+            { name: 'İletişim', path: '/iletisim' },
+          ]),
+        ]}
+      />
 
       <header className="page-header">
         <div className="container">

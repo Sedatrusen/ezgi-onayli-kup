@@ -1,8 +1,9 @@
 import React, { useEffect } from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
-import { Helmet } from 'react-helmet-async';
 import { ArrowLeft, Clock, ArrowRight } from 'lucide-react';
 import { blogPosts } from '../data/posts';
+import { SEO } from '../components/SEO';
+import { SITE_CONFIG, buildCanonicalUrl, buildBreadcrumbSchema } from '../config/site';
 
 export const BlogPost: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -13,12 +14,26 @@ export const BlogPost: React.FC = () => {
 
   if (!post) return <Navigate to="/beslenme-rehberi" replace />;
 
+  const renderInline = (text: string) => {
+    const parts = text.split(/(\*\*.*?\*\*)/g);
+    return parts.map((part, idx) =>
+      part.startsWith('**') && part.endsWith('**') ? (
+        <strong key={idx}>{part.slice(2, -2)}</strong>
+      ) : (
+        <React.Fragment key={idx}>{part}</React.Fragment>
+      )
+    );
+  };
+
   // Simple markdown-like renderer
   const renderContent = (content: string) => {
     return content
       .trim()
       .split('\n\n')
       .map((block, i) => {
+        if (block.startsWith('### ')) {
+          return <h3 key={i} className="post-h3">{block.replace('### ', '')}</h3>;
+        }
         if (block.startsWith('## ')) {
           return <h2 key={i} className="post-h2">{block.replace('## ', '')}</h2>;
         }
@@ -27,37 +42,56 @@ export const BlogPost: React.FC = () => {
           return (
             <ul key={i} className="post-list">
               {items.map((item, j) => (
-                <li key={j}>{item.replace('- ', '').replace(/\*\*(.*?)\*\*/g, '$1')}</li>
+                <li key={j}>{renderInline(item.replace('- ', ''))}</li>
               ))}
             </ul>
           );
         }
-        if (block.startsWith('*') && block.endsWith('*')) {
-          return <p key={i} className="post-disclaimer">{block.replace(/\*/g, '')}</p>;
+        if (block.startsWith('*') && block.endsWith('*') && !block.startsWith('**')) {
+          return <p key={i} className="post-disclaimer">{block.slice(1, -1)}</p>;
         }
-        return <p key={i} className="post-p">{block}</p>;
+        return <p key={i} className="post-p">{renderInline(block)}</p>;
       });
   };
 
   return (
     <>
-      <Helmet>
-        <title>{post.title} | Diyetisyen Ezgi Onaylı Küp</title>
-        <meta name="description" content={post.excerpt.substring(0, 155)} />
-        <meta property="og:title" content={post.title} />
-        <meta property="og:description" content={post.excerpt.substring(0, 155)} />
-        <meta property="og:type" content="article" />
-        <script type="application/ld+json">{JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": post.title,
-          "description": post.excerpt.substring(0, 155),
-          "author": { "@type": "Person", "name": "Ezgi Onaylı Küp" },
-          "publisher": { "@type": "Organization", "name": "Diyetisyen Ezgi Onaylı Küp" },
-          "datePublished": post.publishedAt,
-          "image": "https://ezgionaylikup.com/blog-mediterranean.png"
-        })}</script>
-      </Helmet>
+      <SEO
+        title={`${post.title} | Diyetisyen Ezgi Onaylı Küp`}
+        description={post.excerpt.substring(0, 155)}
+        path={`/beslenme-rehberi/${post.slug}`}
+        type="article"
+        keywords={post.keywords}
+        publishedTime={post.publishedAt}
+        schemas={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            headline: post.title,
+            description: post.excerpt.substring(0, 155),
+            inLanguage: 'tr-TR',
+            mainEntityOfPage: buildCanonicalUrl(`/beslenme-rehberi/${post.slug}`),
+            author: {
+              '@type': 'Person',
+              '@id': `${SITE_CONFIG.siteUrl}/#person`,
+              name: SITE_CONFIG.personName,
+            },
+            publisher: {
+              '@type': 'Organization',
+              '@id': `${SITE_CONFIG.siteUrl}/#clinic`,
+              name: SITE_CONFIG.brandName,
+            },
+            datePublished: post.publishedAt,
+            dateModified: post.updatedAt || post.publishedAt,
+            image: SITE_CONFIG.defaultOgImage,
+          },
+          buildBreadcrumbSchema([
+            { name: 'Ana Sayfa', path: '/' },
+            { name: 'Beslenme Rehberi', path: '/beslenme-rehberi' },
+            { name: post.title, path: `/beslenme-rehberi/${post.slug}` },
+          ]),
+        ]}
+      />
 
       {/* Back */}
       <div className="post-back-bar">

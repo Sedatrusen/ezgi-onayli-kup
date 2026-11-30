@@ -1,11 +1,14 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
+import { SEO } from '../components/SEO';
 
 export const KVKK: React.FC = () => (
   <>
-    <Helmet>
-      <title>KVKK Aydınlatma Metni | Diyetisyen Ezgi Onaylı Küp</title>
-    </Helmet>
+    <SEO
+      title="KVKK Aydınlatma Metni | Diyetisyen Ezgi Onaylı Küp"
+      description="Diyetisyen Ezgi Onaylı Küp 6698 sayılı KVKK kapsamında kişisel verilerin korunması ve aydınlatma metni."
+      path="/kvkk"
+      canonicalPath="/kvkk"
+    />
     <div style={{ paddingTop: 'calc(var(--navbar-height) + 3rem)', paddingBottom: '4rem' }}>
       <div className="container" style={{ maxWidth: 800 }}>
         <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-4xl)', marginBottom: '2rem' }}>

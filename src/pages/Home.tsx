@@ -1,17 +1,26 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet-async';
 import {
   ArrowRight, Leaf, Monitor, MapPin, Sparkles, BookOpen,
-  Video, Users, Star, CheckCircle, ShieldCheck, ClipboardCheck, TrendingUp, Calendar
+  Video, Users, Star, CheckCircle, ShieldCheck, ClipboardCheck, TrendingUp, Calendar, ChevronDown
 } from 'lucide-react';
 import ezgiPortrait from '../assets/ezgi-portrait-new.jpg';
-import faceToFace from '../assets/face-to-face.png';
-import onlineConsulting from '../assets/online-consulting.png';
+import faceToFace from '../assets/face-to-face.webp';
+import onlineConsulting from '../assets/online-consulting.webp';
 import instaProfile from '../assets/insta-profile.png';
 import heroPlantTopleft from '../assets/hero-plant-topleft.jpg';
 import heroSeaBottomright from '../assets/hero-sea-bottomright.jpg';
 import { blogPosts } from '../data/posts';
+import { SEO } from '../components/SEO';
+import {
+  YALOVA_FAQS,
+  buildMedicalBusinessSchema,
+  buildPersonSchema,
+  buildWebSiteSchema,
+  buildFaqSchema,
+} from '../config/site';
+
+const yalovaFaqs = YALOVA_FAQS;
 
 const services = [
   {
@@ -63,27 +72,18 @@ export const Home: React.FC = () => {
 
   return (
     <>
-      <Helmet>
-        <title>Diyetisyen Ezgi Onaylı Küp | Beslenme & Sağlıklı Yaşam</title>
-        <meta name="description" content="Diyetisyen Ezgi Onaylı Küp — Yeme davranışında beden ve zihin bütünlüğü. Yalova'da yüz yüze, Türkiye'nin her yerinden online beslenme danışmanlığı." />
-        <meta property="og:title" content="Diyetisyen Ezgi Onaylı Küp" />
-        <meta property="og:description" content="Yeme davranışında beden ve zihin bütünlüğü. Sürdürülebilir kilo yönetimi." />
-        <script type="application/ld+json">{JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Person",
-          "name": "Ezgi Onaylı Küp",
-          "jobTitle": "Diyetisyen",
-          "url": "https://ezgionaylikup.com",
-          "description": "Yeme davranışında beden ve zihin bütünlüğü.",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Bağlarbaşı Mah. Başçılar Sok. No:1 Daire:9 (Life 226)",
-            "addressLocality": "Yalova",
-            "addressCountry": "TR"
-          },
-          "telephone": "+905542090903"
-        })}</script>
-      </Helmet>
+      <SEO
+        title="Yalova Diyetisyen | Diyetisyen Ezgi Onaylı Küp — Beslenme & Sağlıklı Yaşam"
+        description="Yalova Merkez'de (Bağlarbaşı, Life 226) yüz yüze diyetisyen kliniği ve Türkiye geneli online beslenme danışmanlığı. Diyetisyen Ezgi Onaylı Küp ile sürdürülebilir kilo yönetimi ve yeme davranışı danışmanlığı."
+        path="/"
+        keywords="yalova diyetisyen, yalova merkez diyetisyen, yalova beslenme uzmanı, yalova yüz yüze diyetisyen, yalova kilo verme, diyetisyen ezgi onaylı küp, online diyetisyen, yeme davranışı danışmanlığı"
+        schemas={[
+          buildMedicalBusinessSchema(),
+          buildPersonSchema(),
+          buildWebSiteSchema(),
+          buildFaqSchema(yalovaFaqs),
+        ]}
+      />
 
       {/* ── HERO ── */}
       <section className="hero" aria-label="Ana başlık bölümü">
@@ -198,8 +198,10 @@ export const Home: React.FC = () => {
               <div className="about-preview__img-wrapper">
                 <img
                   src={ezgiPortrait}
-                  alt="Diyetisyen Ezgi Onaylı Küp — Profesyonel portre"
+                  alt="Yalova Diyetisyen Ezgi Onaylı Küp — Profesyonel portre"
                   className="about-preview__img"
+                  loading="lazy"
+                  decoding="async"
                 />
                 <div className="about-preview__img-bg-deco" aria-hidden="true" />
               </div>
@@ -278,7 +280,9 @@ export const Home: React.FC = () => {
               <div className="consulting-card__img">
                 <img
                   src={faceToFace}
-                  alt="Yüz yüze danışmanlık — Yalova kliniği"
+                  alt="Yüz yüze beslenme danışmanlığı — Yalova diyetisyen kliniği"
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
               <div className="consulting-card__body">
@@ -306,7 +310,9 @@ export const Home: React.FC = () => {
               <div className="consulting-card__img">
                 <img
                   src={onlineConsulting}
-                  alt="Online danışmanlık — video görüşme"
+                  alt="Online diyetisyen danışmanlığı — görüntülü beslenme görüşmesi"
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
               <div className="consulting-card__body">
@@ -407,7 +413,7 @@ export const Home: React.FC = () => {
               <article key={post.id} className="blog-card">
                 <Link to={`/beslenme-rehberi/${post.slug}`} className="blog-card__img-link" aria-label={post.title}>
                   <div className="blog-card__img">
-                    <img src={post.image} alt={post.imageAlt} />
+                    <img src={post.image} alt={post.imageAlt} loading="lazy" decoding="async" />
                   </div>
                 </Link>
                 <div className="blog-card__body">
@@ -452,7 +458,7 @@ export const Home: React.FC = () => {
             <div className="insta-header-row">
               <div className="insta-avatar-col">
                 <div className="insta-story-ring">
-                  <img src={instaProfile} alt="Diyetisyen Ezgi Onaylı Küp" className="insta-profile-photo" />
+                  <img src={instaProfile} alt="Yalova Diyetisyen Ezgi Onaylı Küp" className="insta-profile-photo" loading="lazy" decoding="async" />
                 </div>
               </div>
               <div className="insta-counts-col">
@@ -556,6 +562,31 @@ export const Home: React.FC = () => {
                 Akademiye Göz At <ArrowRight size={18} />
               </Link>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── YALOVA LOCAL SEO FAQ ── */}
+      <section className="section bg-white" aria-label="Sık Sorulan Sorular">
+        <div className="container faq-container">
+          <div className="section-header section-header--center reveal">
+            <div className="section-eyebrow">Yalova Kliniği & Online Danışmanlık</div>
+            <h2 className="section-title">Sık Sorulan <em>Sorular</em></h2>
+            <p className="section-subtitle">
+              Yalova Merkez kliniğimizde yüz yüze beslenme danışmanlığı ve online diyetisyen süreci hakkında en çok merak edilenler.
+            </p>
+          </div>
+
+          <div className="faq-list reveal">
+            {yalovaFaqs.map((faq, idx) => (
+              <details key={idx} className="faq-item" open={idx === 0}>
+                <summary className="faq-item__question">
+                  <span>{faq.question}</span>
+                  <ChevronDown size={18} className="faq-item__chevron" aria-hidden="true" />
+                </summary>
+                <p className="faq-item__answer">{faq.answer}</p>
+              </details>
+            ))}
           </div>
         </div>
       </section>
@@ -1781,6 +1812,67 @@ export const Home: React.FC = () => {
             height: 34px;
           }
           .academy-teaser__features { justify-content: center; }
+        }
+
+        /* ── FAQ SECTION ── */
+        .faq-container {
+          max-width: 820px;
+        }
+
+        .faq-list {
+          display: flex;
+          flex-direction: column;
+          gap: var(--space-3);
+        }
+
+        .faq-item {
+          background: var(--color-cream);
+          border: 1px solid var(--color-cream-border);
+          border-radius: var(--radius-lg);
+          padding: var(--space-5) var(--space-6);
+          transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+        }
+
+        .faq-item[open] {
+          border-color: var(--color-sage-light);
+          box-shadow: var(--shadow-sm);
+        }
+
+        .faq-item__question {
+          list-style: none;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: var(--space-4);
+          cursor: pointer;
+          font-family: var(--font-display);
+          font-size: var(--text-xl);
+          font-weight: 600;
+          color: var(--color-text-dark);
+          line-height: 1.35;
+        }
+
+        .faq-item__question::-webkit-details-marker {
+          display: none;
+        }
+
+        .faq-item__chevron {
+          flex-shrink: 0;
+          color: var(--color-sage-dark);
+          transition: transform var(--transition-normal);
+        }
+
+        .faq-item[open] .faq-item__chevron {
+          transform: rotate(180deg);
+        }
+
+        .faq-item__answer {
+          margin-top: var(--space-3);
+          padding-top: var(--space-3);
+          border-top: 1px solid var(--color-cream-border);
+          color: var(--color-text-mid);
+          font-size: var(--text-base);
+          line-height: 1.7;
         }
       `}</style>
     </>

@@ -1,4 +1,4 @@
+# Özel domain bağlanana kadar geçici olarak indeksleme kapalıdır.
+# Domain hazır olduğunda src/config/site.ts içinde ALLOW_INDEXING = true yapın.
 User-agent: *
-Allow: /
-
-Sitemap: https://ezgionaylikup.com/sitemap.xml
+Disallow: /

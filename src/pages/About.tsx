@@ -1,8 +1,9 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet-async';
 import { ArrowRight, GraduationCap, Briefcase, Sparkles } from 'lucide-react';
 import ezgiPortrait from '../assets/ezgi-portrait-new.jpg';
+import { SEO } from '../components/SEO';
+import { buildPersonSchema, buildBreadcrumbSchema } from '../config/site';
 
 const education = [
   { year: '20XX', title: 'Beslenme ve Diyetetik Lisans', institution: 'Üniversite Adı', desc: 'Beslenme bilimleri alanında lisans eğitimi tamamlandı.' },
@@ -35,10 +36,20 @@ export const About: React.FC = () => {
 
   return (
     <>
-      <Helmet>
-        <title>Hakkımda | Diyetisyen Ezgi Onaylı Küp</title>
-        <meta name="description" content="Diyetisyen Ezgi Onaylı Küp hakkında: eğitim geçmişi, mesleki deneyim ve beslenme danışmanlığı yaklaşımı." />
-      </Helmet>
+      <SEO
+        title="Hakkımda | Yalova Diyetisyen Ezgi Onaylı Küp"
+        description="Yalova Diyetisyen Ezgi Onaylı Küp hakkında: beslenme felsefesi, eğitim geçmişi, mesleki deneyimi ve Yalova kliniğinde yüz yüze & online beslenme danışmanlığı yaklaşımı."
+        path="/hakkimda"
+        type="profile"
+        keywords="diyetisyen ezgi onaylı küp, yalova diyetisyen kimdir, yalova beslenme ve diyetetik, yeme davranışı diyetisyeni"
+        schemas={[
+          buildPersonSchema(),
+          buildBreadcrumbSchema([
+            { name: 'Ana Sayfa', path: '/' },
+            { name: 'Hakkımda', path: '/hakkimda' },
+          ]),
+        ]}
+      />
 
       {/* ── PAGE HEADER ── */}
       <header className="page-header">

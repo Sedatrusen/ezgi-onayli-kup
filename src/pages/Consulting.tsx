@@ -1,9 +1,10 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet-async';
 import { ArrowRight, MapPin, Monitor, CheckCircle, Clock, Users } from 'lucide-react';
 import ezgiPortrait from '../assets/ezgi-portrait-new.jpg';
-import onlineConsulting from '../assets/online-consulting.png';
+import onlineConsulting from '../assets/online-consulting.webp';
+import { SEO } from '../components/SEO';
+import { SITE_CONFIG, buildBreadcrumbSchema } from '../config/site';
 
 const faceToFaceFeatures = [
   'Kapsamlı kişisel değerlendirme görüşmesi',
@@ -46,10 +47,28 @@ export const Consulting: React.FC = () => {
 
   return (
     <>
-      <Helmet>
-        <title>Danışmanlık | Diyetisyen Ezgi Onaylı Küp</title>
-        <meta name="description" content="Yüz yüze Yalova kliniğinde ve Türkiye genelinde online beslenme danışmanlığı. Kişiye özel program ve düzenli takip." />
-      </Helmet>
+      <SEO
+        title="Yalova Yüz Yüze & Online Diyetisyen Danışmanlığı | Dyt. Ezgi Onaylı Küp"
+        description="Yalova Merkez kliniğinde yüz yüze diyetisyen görüşmeleri (antropometrik ölçüm, kişiye özel beslenme programı) ve Türkiye genelinde online beslenme danışmanlığı."
+        path="/danismanlik"
+        keywords="yalova yüz yüze diyetisyen, yalova diyetisyen danışmanlık, yalova kilo yönetimi, kişiye özel beslenme programı yalova, online diyetisyen"
+        schemas={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: 'Yalova Yüz Yüze ve Online Beslenme Danışmanlığı',
+            serviceType: 'Beslenme ve Diyetisyen Danışmanlığı',
+            provider: { '@id': `${SITE_CONFIG.siteUrl}/#clinic` },
+            areaServed: ['Yalova', 'Çiftlikköy', 'Çınarcık', 'Altınova', 'Termal', 'Türkiye'],
+            description:
+              "Yalova Merkez'de yüz yüze ölçüm ve değerlendirme ile Türkiye genelinde görüntülü online beslenme danışmanlığı.",
+          },
+          buildBreadcrumbSchema([
+            { name: 'Ana Sayfa', path: '/' },
+            { name: 'Danışmanlık', path: '/danismanlik' },
+          ]),
+        ]}
+      />
 
       <header className="page-header">
         <div className="container">

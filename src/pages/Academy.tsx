@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { Helmet } from 'react-helmet-async';
 import { BookOpen, Video, Users, Layers, Bell, ArrowRight } from 'lucide-react';
 import { academyProducts, categoryLabels } from '../data/academy';
+import { SEO } from '../components/SEO';
+import { buildBreadcrumbSchema } from '../config/site';
 
 const categoryIcons: Record<string, React.ReactNode> = {
   'rehber':  <BookOpen size={18} />,
@@ -42,10 +43,18 @@ export const Academy: React.FC = () => {
 
   return (
     <>
-      <Helmet>
-        <title>Ezgi Onaylı Küp Akademi | Diyetisyen Ezgi Onaylı Küp</title>
-        <meta name="description" content="Ezgi Onaylı Küp Akademi — Beslenme eğitimleri, e-kitaplar, video rehberler ve grup çalışmaları. Genel bilgilendirme amaçlı dijital içerikler." />
-      </Helmet>
+      <SEO
+        title="Ezgi Onaylı Küp Akademi | Beslenme Eğitimleri & E-Kitaplar"
+        description="Diyetisyen Ezgi Onaylı Küp Akademi — Beslenme eğitimleri, e-kitaplar, video rehberler ve grup çalışmaları. Bilimsel temelli dijital beslenme kaynakları."
+        path="/akademi"
+        keywords="beslenme akademisi, beslenme e-kitap, sağlıklı beslenme eğitimleri, diyetisyen ezgi onaylı küp akademi"
+        schemas={[
+          buildBreadcrumbSchema([
+            { name: 'Ana Sayfa', path: '/' },
+            { name: 'Akademi', path: '/akademi' },
+          ]),
+        ]}
+      />
 
       {/* ── PAGE HEADER ── */}
       <header className="academy-header">

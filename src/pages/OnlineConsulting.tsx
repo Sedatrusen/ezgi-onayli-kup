@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { Helmet } from 'react-helmet-async';
 import { CheckCircle, Clock, MessageCircle } from 'lucide-react';
-import onlineConsulting from '../assets/online-consulting.png';
+import onlineConsulting from '../assets/online-consulting.webp';
+import { SEO } from '../components/SEO';
+import { SITE_CONFIG, buildBreadcrumbSchema } from '../config/site';
 
 const steps = [
   { num: '01', title: 'Başvuru Formu', desc: 'Aşağıdaki formu doldurarak bilgi talebinde bulunun. İhtiyaçlarınızı ve beklentilerinizi kısaca paylaşın.' },
@@ -52,10 +53,28 @@ export const OnlineConsulting: React.FC = () => {
 
   return (
     <>
-      <Helmet>
-        <title>Online Danışmanlık | Diyetisyen Ezgi Onaylı Küp</title>
-        <meta name="description" content="Türkiye'nin her yerinden online beslenme danışmanlığı. Video görüşme, kişiye özel program ve düzenli takip. Bilgi al ve başvur." />
-      </Helmet>
+      <SEO
+        title="Online Diyetisyen & Beslenme Danışmanlığı | Dyt. Ezgi Onaylı Küp"
+        description="Türkiye'nin her yerinden görüntülü online diyetisyen danışmanlığı. Kişiye özel beslenme programı, yeme davranışı değerlendirmesi ve düzenli takip desteği."
+        path="/online-danismanlik"
+        keywords="online diyetisyen, online beslenme danışmanlığı, uzaktan diyet takibi, yalova online diyetisyen, diyetisyen ezgi onaylı küp"
+        schemas={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: 'Online Beslenme ve Diyetisyen Danışmanlığı',
+            serviceType: 'Online Diyetisyen Hizmeti',
+            provider: { '@id': `${SITE_CONFIG.siteUrl}/#clinic` },
+            areaServed: 'Türkiye',
+            description:
+              'Görüntülü görüşme, kişiye özel sürdürülebilir beslenme planı ve düzenli mesajlaşma takibi ile online diyetisyen danışmanlığı.',
+          },
+          buildBreadcrumbSchema([
+            { name: 'Ana Sayfa', path: '/' },
+            { name: 'Online Danışmanlık', path: '/online-danismanlik' },
+          ]),
+        ]}
+      />
 
       <header className="page-header">
         <div className="container">
