@@ -1,63 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ezgionaylikup.com/</loc>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ezgionaylikup.com/hakkimda</loc>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/hakkimda</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://ezgionaylikup.com/danismanlik</loc>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/danismanlik</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://ezgionaylikup.com/online-danismanlik</loc>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/online-danismanlik</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://ezgionaylikup.com/akademi</loc>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/iletisim</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/akademi</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ezgionaylikup.com/beslenme-rehberi</loc>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ezgionaylikup.com/beslenme-rehberi/akdeniz-tipi-beslenme-nedir</loc>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi/yalova-diyetisyen-secimi-ve-ilk-gorusme-rehberi</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ezgionaylikup.com/beslenme-rehberi/yeme-davranisi-nedir</loc>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi/surdurulebilir-beslenme</loc>
+    <lastmod>2025-06-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ezgionaylikup.com/beslenme-rehberi/gunluk-su-ihtiyaci</loc>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi/protein-kaynaklari</loc>
+    <lastmod>2025-05-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ezgionaylikup.com/beslenme-rehberi/protein-kaynaklari</loc>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi/gunluk-su-ihtiyaci</loc>
+    <lastmod>2025-04-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ezgionaylikup.com/beslenme-rehberi/surdurulebilir-beslenme</loc>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi/yeme-davranisi-nedir</loc>
+    <lastmod>2025-04-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ezgionaylikup.com/iletisim</loc>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi/akdeniz-tipi-beslenme-nedir</loc>
+    <lastmod>2025-03-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sedatrusen.github.io/ezgi-onayli-kup/kvkk</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
