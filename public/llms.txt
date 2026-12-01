@@ -18,23 +18,23 @@
 - **Yeme Davranışı ve Mindful Eating Danışmanlığı** (Yalova & Online): Duygusal yeme, açlık-tokluk farkındalığı ve beslenmede beden-zihin bütünlüğüne odaklanan danışmanlık süreci.
 
 ## Temel Sayfalar
-- [Ana Sayfa](https://sedatrusen.github.io/ezgi-onayli-kup/): Yalova diyetisyen kliniği özeti, hizmetler, sık sorulan sorular ve randevu bağlantıları.
-- [Hakkımda](https://sedatrusen.github.io/ezgi-onayli-kup/hakkimda): Diyetisyen Ezgi Onaylı Küp'ün beslenme felsefesi ve yaklaşımı.
-- [Yüz Yüze & Online Danışmanlık](https://sedatrusen.github.io/ezgi-onayli-kup/danismanlik): Yalova Merkez kliniğinde yüz yüze danışmanlık ve süreç adımları.
-- [Online Danışmanlık](https://sedatrusen.github.io/ezgi-onayli-kup/online-danismanlik): Türkiye'nin her yerinden görüntülü online diyetisyen başvuru ve takip süreci.
-- [İletişim & Randevu](https://sedatrusen.github.io/ezgi-onayli-kup/iletisim): Yalova klinik adresi, harita, telefon, WhatsApp ve iletişim formu.
-- [Beslenme Rehberi](https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi): Bilimsel temelli beslenme yazıları ve rehberler.
-- [Akademi](https://sedatrusen.github.io/ezgi-onayli-kup/akademi): Beslenme eğitimleri, rehberler ve dijital içerikler.
+- [Ana Sayfa](https://diyetisyenezgionaylikup.com/): Yalova diyetisyen kliniği özeti, hizmetler, sık sorulan sorular ve randevu bağlantıları.
+- [Hakkımda](https://diyetisyenezgionaylikup.com/hakkimda): Diyetisyen Ezgi Onaylı Küp'ün beslenme felsefesi ve yaklaşımı.
+- [Yüz Yüze & Online Danışmanlık](https://diyetisyenezgionaylikup.com/danismanlik): Yalova Merkez kliniğinde yüz yüze danışmanlık ve süreç adımları.
+- [Online Danışmanlık](https://diyetisyenezgionaylikup.com/online-danismanlik): Türkiye'nin her yerinden görüntülü online diyetisyen başvuru ve takip süreci.
+- [İletişim & Randevu](https://diyetisyenezgionaylikup.com/iletisim): Yalova klinik adresi, harita, telefon, WhatsApp ve iletişim formu.
+- [Beslenme Rehberi](https://diyetisyenezgionaylikup.com/beslenme-rehberi): Bilimsel temelli beslenme yazıları ve rehberler.
+- [Akademi](https://diyetisyenezgionaylikup.com/akademi): Beslenme eğitimleri, rehberler ve dijital içerikler.
 
 ## Beslenme Rehberi Yazıları
-- [Yalova'da Diyetisyen Seçerken Nelere Dikkat Etmeli? İlk Görüşme Rehberi](https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi/yalova-diyetisyen-secimi-ve-ilk-gorusme-rehberi): Yalova'da yüz yüze veya online beslenme danışmanlığı almayı düşünüyorsanız, doğru diyetisyeni seçmek ve ilk görüşmeye hazırlanmak süreci çok daha verimli kılar.
-- [Sürdürülebilir Beslenme Alışkanlıkları Nasıl Edinilir?](https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi/surdurulebilir-beslenme): Kısa süreli diyet listeleri değil, uzun vadeli ve sürdürülebilir beslenme alışkanlıkları kalıcı değişimin anahtarıdır. Küçük ama tutarlı adımlarla büyük farklar yaratılabilir.
-- [Protein Kaynakları Nelerdir?](https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi/protein-kaynaklari): Protein, kasların, enzimlerin ve hormonların yapı taşıdır. Beslenmenizde kaliteli protein kaynaklarını doğru dengede yer vermek, genel sağlığınız için büyük önem taşır.
-- [Günlük Ne Kadar Su İçmeliyiz?](https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi/gunluk-su-ihtiyaci): Su, vücudumuzun temel yapı taşıdır. Yeterli su tüketimi metabolizma, enerji düzeyi ve genel sağlık için kritik önemdedir. Peki gerçekten ne kadar su içmeliyiz?
-- [Yeme Davranışını Anlamak: Zihin ve Beden Bağlantısı](https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi/yeme-davranisi-nedir): Neden aç olmadan yiyoruz? Duygular beslenme davranışımızı nasıl şekillendiriyor? Yeme davranışını anlamak, sürdürülebilir bir beslenme düzeni kurmanın ilk adımıdır.
-- [Akdeniz Tipi Beslenme Nedir? Neden Bu Kadar Önemli?](https://sedatrusen.github.io/ezgi-onayli-kup/beslenme-rehberi/akdeniz-tipi-beslenme-nedir): Akdeniz tipi beslenme, bilimsel araştırmalarla desteklenen ve sürdürülebilirliğiyle öne çıkan bir beslenme yaklaşımıdır. Yüzyıllardır Akdeniz coğrafyasında yaşayan toplulukların yaşam biçiminden ilham alan bu model, sağlıklı yağları, sebze-meyveyi ve tam tahılları ön plana çıkarır.
+- [Yalova'da Diyetisyen Seçerken Nelere Dikkat Etmeli? İlk Görüşme Rehberi](https://diyetisyenezgionaylikup.com/beslenme-rehberi/yalova-diyetisyen-secimi-ve-ilk-gorusme-rehberi): Yalova'da yüz yüze veya online beslenme danışmanlığı almayı düşünüyorsanız, doğru diyetisyeni seçmek ve ilk görüşmeye hazırlanmak süreci çok daha verimli kılar.
+- [Sürdürülebilir Beslenme Alışkanlıkları Nasıl Edinilir?](https://diyetisyenezgionaylikup.com/beslenme-rehberi/surdurulebilir-beslenme): Kısa süreli diyet listeleri değil, uzun vadeli ve sürdürülebilir beslenme alışkanlıkları kalıcı değişimin anahtarıdır. Küçük ama tutarlı adımlarla büyük farklar yaratılabilir.
+- [Protein Kaynakları Nelerdir?](https://diyetisyenezgionaylikup.com/beslenme-rehberi/protein-kaynaklari): Protein, kasların, enzimlerin ve hormonların yapı taşıdır. Beslenmenizde kaliteli protein kaynaklarını doğru dengede yer vermek, genel sağlığınız için büyük önem taşır.
+- [Günlük Ne Kadar Su İçmeliyiz?](https://diyetisyenezgionaylikup.com/beslenme-rehberi/gunluk-su-ihtiyaci): Su, vücudumuzun temel yapı taşıdır. Yeterli su tüketimi metabolizma, enerji düzeyi ve genel sağlık için kritik önemdedir. Peki gerçekten ne kadar su içmeliyiz?
+- [Yeme Davranışını Anlamak: Zihin ve Beden Bağlantısı](https://diyetisyenezgionaylikup.com/beslenme-rehberi/yeme-davranisi-nedir): Neden aç olmadan yiyoruz? Duygular beslenme davranışımızı nasıl şekillendiriyor? Yeme davranışını anlamak, sürdürülebilir bir beslenme düzeni kurmanın ilk adımıdır.
+- [Akdeniz Tipi Beslenme Nedir? Neden Bu Kadar Önemli?](https://diyetisyenezgionaylikup.com/beslenme-rehberi/akdeniz-tipi-beslenme-nedir): Akdeniz tipi beslenme, bilimsel araştırmalarla desteklenen ve sürdürülebilirliğiyle öne çıkan bir beslenme yaklaşımıdır. Yüzyıllardır Akdeniz coğrafyasında yaşayan toplulukların yaşam biçiminden ilham alan bu model, sağlıklı yağları, sebze-meyveyi ve tam tahılları ön plana çıkarır.
 
 ## AI & Tam Metin Kaynakları
-- [Tam Bilgi Tabanı (llms-full.txt)](https://sedatrusen.github.io/ezgi-onayli-kup/llms-full.txt): Tüm hizmet detayları, sık sorulan sorular ve blog yazılarının tam metinleri.
-- [RSS Beslemesi](https://sedatrusen.github.io/ezgi-onayli-kup/rss.xml)
-- [Site Haritası](https://sedatrusen.github.io/ezgi-onayli-kup/sitemap.xml)
+- [Tam Bilgi Tabanı (llms-full.txt)](https://diyetisyenezgionaylikup.com/llms-full.txt): Tüm hizmet detayları, sık sorulan sorular ve blog yazılarının tam metinleri.
+- [RSS Beslemesi](https://diyetisyenezgionaylikup.com/rss.xml)
+- [Site Haritası](https://diyetisyenezgionaylikup.com/sitemap.xml)

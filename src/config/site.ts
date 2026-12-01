@@ -7,7 +7,7 @@ import googleReviewsData from '../data/googleReviewsFallback.json';
 //   2. ALLOW_INDEXING değerini true yapın
 // ============================================================
 
-const DEFAULT_SITE_URL = 'https://sedatrusen.github.io/ezgi-onayli-kup';
+const DEFAULT_SITE_URL = 'https://diyetisyenezgionaylikup.com';
 
 const rawEnvUrl =
   typeof import.meta !== 'undefined' && import.meta.env?.VITE_SITE_URL
@@ -19,8 +19,8 @@ const rawEnvIndexing =
     ? String(import.meta.env.VITE_ALLOW_INDEXING).toLowerCase()
     : '';
 
-/** Özel domain bağlanana kadar arama motoru ve AI bot indekslemesini kapalı tutar. */
-export const ALLOW_INDEXING = rawEnvIndexing === 'true' ? true : false;
+/** Arama motoru ve AI Search indekslemesi (canlı özel domainde açık). */
+export const ALLOW_INDEXING = rawEnvIndexing === 'false' ? false : true;
 
 export const SITE_URL = (rawEnvUrl || DEFAULT_SITE_URL).replace(/\/+$/, '');
 
