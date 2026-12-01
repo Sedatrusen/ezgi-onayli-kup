@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, MapPin, Monitor, CheckCircle, Clock, Users } from 'lucide-react';
-import ezgiPortrait from '../assets/ezgi-portrait-new.jpg';
+import faceToFace from '../assets/face-to-face.webp';
 import onlineConsulting from '../assets/online-consulting.webp';
 import { SEO } from '../components/SEO';
 import { SITE_CONFIG, buildBreadcrumbSchema } from '../config/site';
@@ -88,9 +88,12 @@ export const Consulting: React.FC = () => {
         <div className="container consulting-split">
           <div className="reveal">
             <img
-              src={ezgiPortrait}
+              src={faceToFace}
               alt="Yüz yüze danışmanlık — Yalova kliniği ortamı"
               className="consulting-img"
+              style={{ objectPosition: 'center 72%' }}
+              loading="lazy"
+              decoding="async"
             />
           </div>
           <div className="reveal">

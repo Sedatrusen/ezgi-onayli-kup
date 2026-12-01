@@ -282,6 +282,7 @@ export const Home: React.FC = () => {
                 <img
                   src={faceToFace}
                   alt="Yüz yüze beslenme danışmanlığı — Yalova diyetisyen kliniği"
+                  style={{ objectPosition: 'center 72%' }}
                   loading="lazy"
                   decoding="async"
                 />
@@ -730,41 +731,57 @@ export const Home: React.FC = () => {
         }
 
         .hero-brand-subtitle {
-          font-size: var(--text-xs);
-          letter-spacing: 0.25em;
-          color: var(--color-text-mid);
-          font-weight: 500;
-          margin-bottom: 2px;
+          display: inline-flex;
+          align-items: center;
+          gap: 12px;
+          font-family: var(--font-body);
+          font-size: 0.7rem;
+          letter-spacing: 0.34em;
+          color: var(--color-sage-dark);
+          font-weight: 600;
+          margin-bottom: 6px;
+        }
+
+        .hero-brand-subtitle::before,
+        .hero-brand-subtitle::after {
+          content: '';
+          width: 22px;
+          height: 1px;
+          background: linear-gradient(90deg, transparent, var(--color-sage-light));
+        }
+
+        .hero-brand-subtitle::after {
+          background: linear-gradient(90deg, var(--color-sage-light), transparent);
         }
 
         .hero-brand-title {
-          font-family: 'Alex Brush', cursive;
-          font-size: clamp(2.8rem, 8vw, 4rem);
+          font-family: var(--font-display);
+          font-size: clamp(2.35rem, 5.8vw, 3.65rem);
           color: var(--color-text-dark);
-          line-height: 1.15;
-          font-weight: 300;
-          white-space: nowrap;
-          letter-spacing: 0.01em;
+          line-height: 1.08;
+          font-weight: 600;
+          letter-spacing: 0.03em;
           -webkit-font-smoothing: antialiased;
         }
 
         .hero-brand-divider {
-          width: 60px;
+          width: 96px;
           height: 1px;
-          background: var(--color-cream-border);
-          margin: var(--space-3) auto 0;
+          background: linear-gradient(90deg, transparent, var(--color-sage-light), transparent);
+          margin: var(--space-4) auto 0;
           position: relative;
         }
 
         .hero-brand-divider .dot {
           position: absolute;
-          width: 4px;
-          height: 4px;
-          background: var(--color-text-light);
-          border-radius: 50%;
-          top: -1.5px;
+          width: 7px;
+          height: 7px;
+          background: var(--color-lemon);
+          border: 1px solid var(--color-sage-dark);
+          border-radius: 1px;
+          top: -3px;
           left: 50%;
-          transform: translateX(-50%);
+          transform: translateX(-50%) rotate(45deg);
         }
 
         .hero__badge {
@@ -783,18 +800,19 @@ export const Home: React.FC = () => {
         .hero__title {
           font-family: var(--font-display);
           font-size: var(--text-5xl);
-          font-weight: 400;
-          line-height: 1.25;
-          color: #2D3E35;
+          font-weight: 500;
+          line-height: 1.18;
+          color: #243428;
+          letter-spacing: -0.01em;
           margin-bottom: var(--space-4);
         }
 
         .hero-title-script {
-          font-family: var(--font-script);
-          font-size: 1.15em;
-          color: #5C7A58;
+          font-family: var(--font-display);
+          font-size: 1.04em;
+          color: var(--color-sage-dark);
           font-style: italic;
-          font-weight: 400;
+          font-weight: 500;
         }
 
         .hero__subtitle {
@@ -1145,12 +1163,12 @@ export const Home: React.FC = () => {
         }
 
         .poster-quote-text em {
-          font-family: 'Alex Brush', cursive;
-          font-size: 2.3rem;
+          font-family: var(--font-display);
+          font-size: 1.1em;
           color: var(--color-sage-dark);
-          font-style: normal;
-          display: inline-block;
-          margin-left: 6px;
+          font-style: italic;
+          font-weight: 600;
+          margin-left: 4px;
         }
 
         .about-preview__actions {
@@ -1770,9 +1788,9 @@ export const Home: React.FC = () => {
 
         @media (max-width: 640px) {
           .hero-brand-title {
-            font-size: clamp(2.3rem, 7.8vw, 3.2rem);
-            font-weight: 300;
-            white-space: nowrap;
+            font-size: clamp(2rem, 8.2vw, 2.75rem);
+            font-weight: 600;
+            letter-spacing: 0.02em;
           }
           .hero__title { font-size: var(--text-4xl); }
           .blog-preview-grid { grid-template-columns: 1fr; }

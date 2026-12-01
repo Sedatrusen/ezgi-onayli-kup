@@ -26,7 +26,7 @@
   /* Typography */
   --font-display: 'Cormorant Garamond', Georgia, serif;
   --font-body:    'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-script:  'Alex Brush', 'Dancing Script', 'Caveat', 'Great Vibes', 'Sacramento', cursive;
+  --font-accent:  'Cormorant Garamond', Georgia, serif;
 
   /* Font sizes */
   --text-xs:   0.75rem;
@@ -661,21 +661,34 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-text-dark);
 }
 
-/* --- Signature / Handwriting Typography --- */
+/* --- Editorial Accent Typography --- */
 .script-eyebrow {
-  font-family: var(--font-script) !important;
-  font-size: var(--text-2xl) !important;
-  text-transform: none !important;
-  letter-spacing: 0.02em !important;
-  font-weight: 500 !important;
-  color: var(--color-text-mid) !important;
+  font-family: var(--font-body) !important;
+  font-size: var(--text-xs) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.22em !important;
+  font-weight: 600 !important;
+  color: var(--color-sage-dark) !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.script-eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 1.5px;
+  background: var(--color-lemon);
 }
 
 .ezgi-script-title {
-  font-family: var(--font-script) !important;
-  font-size: 1.25em !important;
+  font-family: var(--font-display) !important;
+  font-style: italic !important;
+  font-size: 1.04em !important;
   font-weight: 500 !important;
-  color: var(--color-text-dark) !important;
+  color: var(--color-sage-dark) !important;
   display: inline-block;
-  line-height: 1;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
 }
