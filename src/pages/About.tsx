@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, GraduationCap, Briefcase, Sparkles } from 'lucide-react';
-import ezgiPortrait from '../assets/ezgi-portrait-new.jpg';
+import faceToFace from '../assets/face-to-face.webp';
 import { SEO } from '../components/SEO';
 import { buildPersonSchema, buildBreadcrumbSchema } from '../config/site';
 
@@ -71,9 +71,12 @@ export const About: React.FC = () => {
         <div className="container about-intro">
           <div className="about-intro__img reveal">
             <img
-              src={ezgiPortrait}
-              alt="Diyetisyen Ezgi Onaylı Küp — Klinik ortamında"
+              src={faceToFace}
+              alt="Diyetisyen Ezgi Onaylı Küp — Yalova Kliniği"
               className="about-intro__img-el"
+              style={{ objectPosition: 'center 68%' }}
+              loading="lazy"
+              decoding="async"
             />
             <div className="about-intro__img-deco" aria-hidden="true" />
           </div>

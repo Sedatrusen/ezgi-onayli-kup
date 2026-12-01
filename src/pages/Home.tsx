@@ -4,7 +4,6 @@ import {
   ArrowRight, Leaf, Monitor, MapPin, Sparkles, BookOpen,
   Video, Users, Star, CheckCircle, ShieldCheck, ClipboardCheck, TrendingUp, Calendar, ChevronDown
 } from 'lucide-react';
-import ezgiPortrait from '../assets/ezgi-portrait-new.jpg';
 import faceToFace from '../assets/face-to-face.webp';
 import onlineConsulting from '../assets/online-consulting.webp';
 import instaProfile from '../assets/insta-profile.png';
@@ -198,9 +197,10 @@ export const Home: React.FC = () => {
             <div className="about-preview__img-col reveal">
               <div className="about-preview__img-wrapper">
                 <img
-                  src={ezgiPortrait}
-                  alt="Yalova Diyetisyen Ezgi Onaylı Küp — Profesyonel portre"
+                  src={faceToFace}
+                  alt="Yalova Diyetisyen Ezgi Onaylı Küp — Klinik ortamı"
                   className="about-preview__img"
+                  style={{ objectPosition: 'center 68%' }}
                   loading="lazy"
                   decoding="async"
                 />
