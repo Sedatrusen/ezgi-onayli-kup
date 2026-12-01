@@ -187,7 +187,7 @@ function generateLlmsTxt(siteConfig, posts, buildCanonicalUrl) {
 - **Telefon / WhatsApp:** ${siteConfig.phoneDisplay} (${siteConfig.whatsappUrl})
 - **E-posta:** ${siteConfig.email}
 - **Instagram:** ${siteConfig.instagramUrl} (${siteConfig.instagramHandle})
-- **Google Haritalar:** ${siteConfig.mapsUrl}
+- **Google Haritalar & Değerlendirmeler:** ${siteConfig.googleRating.toFixed(1)} / 5 (${siteConfig.googleReviewsCount} Google yorumu) — ${siteConfig.googleProfileUrl}
 
 ## Hizmetler
 ${servicesList}
@@ -254,7 +254,47 @@ function writeBoth(filename, content) {
   fs.writeFileSync(path.join(publicDir, filename), content, 'utf-8');
 }
 
+async function syncFeaturableReviewsSnapshot() {
+  const apiUrl = 'https://api.featurable.com/v2/widgets/bb40c351-66f4-4a39-8f88-d37b86f41db0';
+  const fallbackFile = path.join(rootDir, 'src', 'data', 'googleReviewsFallback.json');
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 5000);
+    const res = await fetch(apiUrl, { signal: controller.signal });
+    clearTimeout(timer);
+    if (!res.ok) return;
+    const raw = await res.json();
+    const w = raw?.widget;
+    if (!w?.reviews?.length) return;
+    const reviews = w.reviews
+      .map((r) => ({
+        id: r.id,
+        authorName: r.author?.name?.trim() || 'Danışan',
+        avatarUrl: r.author?.avatarUrl || null,
+        rating: r.rating?.value || 5,
+        text: (r.originalText || r.text || '').trim(),
+        publishedAt: r.publishedAt || '',
+      }))
+      .filter((r) => r.text.length > 0);
+    if (!reviews.length) return;
+    const out = {
+      rating: w.gbpLocationSummary?.rating ?? 5,
+      reviewsCount: w.gbpLocationSummary?.reviewsCount ?? reviews.length,
+      writeAReviewUri:
+        w.gbpLocationSummary?.writeAReviewUri || 'https://share.google/rCPvv9EYYi97paeP6',
+      reviews,
+    };
+    fs.writeFileSync(fallbackFile, `${JSON.stringify(out, null, 2)}\n`, 'utf-8');
+    console.log(
+      `  ✓ Google yorumları Featurable'dan güncellendi (${out.rating}/5 · ${out.reviewsCount} yorum)`
+    );
+  } catch {
+    // Offline build or temporary network issue: keep existing verified snapshot
+  }
+}
+
 async function run() {
+  await syncFeaturableReviewsSnapshot();
   console.log('🔨 SSR paketi derleniyor (pre-rendering)...');
   execSync('npx vite build --ssr src/entry-server.tsx --outDir .ssr-temp', {
     cwd: rootDir,

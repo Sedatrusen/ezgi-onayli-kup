@@ -49,13 +49,13 @@ export function render(routePath: string) {
   const { helmet } = helmetContext;
   const headTags = helmet
     ? [
-        helmet.title.toString(),
-        helmet.meta.toString(),
-        helmet.link.toString(),
-        helmet.script.toString(),
-      ]
-        .filter(Boolean)
-        .join('\n    ')
+      helmet.title.toString(),
+      helmet.meta.toString(),
+      helmet.link.toString(),
+      helmet.script.toString(),
+    ]
+      .filter(Boolean)
+      .join('\n    ')
     : '';
 
   return { html, headTags };

@@ -1,3 +1,5 @@
+import googleReviewsData from '../data/googleReviewsFallback.json';
+
 // ============================================================
 // SITE & YALOVA LOCAL SEO CONFIGURATION
 // Özel domain alındığında:
@@ -51,7 +53,13 @@ export const SITE_CONFIG = {
     placename: 'Yalova',
   },
   mapsUrl:
-    'https://maps.google.com/?q=Ba%C4%9Flarba%C5%9F%C4%B1+Mahallesi+Ba%C5%9F%C3%A7%C4%B1lar+Sokak+No:1+Life+226+Yalova',
+    'https://www.google.com/maps/place//data=!4m2!3m1!1s0x14cafbc29aa9228d:0x46745fdc0ec1b70f',
+  googleProfileUrl: 'https://share.google/rCPvv9EYYi97paeP6',
+  featurableWidgetId: 'bb40c351-66f4-4a39-8f88-d37b86f41db0',
+  featurableApiUrl:
+    'https://api.featurable.com/v2/widgets/bb40c351-66f4-4a39-8f88-d37b86f41db0',
+  googleRating: googleReviewsData.rating,
+  googleReviewsCount: googleReviewsData.reviewsCount,
   areaServed: [
     'Yalova',
     'Yalova Merkez',
@@ -167,7 +175,14 @@ export function buildMedicalBusinessSchema() {
       '@type': name === 'Türkiye' ? 'Country' : 'City',
       name,
     })),
-    sameAs: [SITE_CONFIG.instagramUrl],
+    sameAs: [SITE_CONFIG.instagramUrl, SITE_CONFIG.googleProfileUrl],
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: SITE_CONFIG.googleRating,
+      reviewCount: SITE_CONFIG.googleReviewsCount,
+      bestRating: 5,
+      worstRating: 1,
+    },
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name: 'Beslenme ve Diyetisyen Danışmanlığı Hizmetleri',
@@ -208,7 +223,7 @@ export function buildPersonSchema() {
     image: SITE_CONFIG.defaultOgImage,
     telephone: SITE_CONFIG.phone,
     email: SITE_CONFIG.email,
-    sameAs: [SITE_CONFIG.instagramUrl],
+    sameAs: [SITE_CONFIG.instagramUrl, SITE_CONFIG.googleProfileUrl],
     knowsAbout: SITE_CONFIG.specialties,
     worksFor: {
       '@id': `${SITE_URL}/#clinic`,

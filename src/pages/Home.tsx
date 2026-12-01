@@ -12,6 +12,7 @@ import heroPlantTopleft from '../assets/hero-plant-topleft.jpg';
 import heroSeaBottomright from '../assets/hero-sea-bottomright.jpg';
 import { blogPosts } from '../data/posts';
 import { SEO } from '../components/SEO';
+import { GoogleReviews } from '../components/GoogleReviews';
 import {
   YALOVA_FAQS,
   buildMedicalBusinessSchema,
@@ -396,6 +397,9 @@ export const Home: React.FC = () => {
           </div>
         </div>
       </section>
+
+      {/* ── GOOGLE REVIEWS (DYNAMIC VIA FEATURABLE V2 API) ── */}
+      <GoogleReviews />
 
       {/* ── BLOG PREVIEW ── */}
       <section className="section bg-white" aria-label="Beslenme Rehberi son yazılar">
