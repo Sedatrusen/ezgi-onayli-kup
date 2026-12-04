@@ -139,7 +139,9 @@ export function buildCanonicalUrl(path = '/'): string {
   if (normalized === '/') {
     return `${SITE_URL}/`;
   }
-  return `${SITE_URL}${normalized.replace(/\/+$/, '')}`;
+  // GitHub Pages serves pre-rendered directory routes with a trailing slash (HTTP 200).
+  // Matching the trailing slash eliminates 301 redirect loops in sitemap.xml & canonicals.
+  return `${SITE_URL}${normalized.replace(/\/+$/, '')}/`;
 }
 
 export function buildMedicalBusinessSchema() {
@@ -219,7 +221,7 @@ export function buildPersonSchema() {
     jobTitle: 'Diyetisyen',
     description:
       "Yalova'da yüz yüze ve Türkiye genelinde online beslenme danışmanlığı sunan diyetisyen. Yeme davranışında beden ve zihin bütünlüğü ve sürdürülebilir kilo yönetimi.",
-    url: `${SITE_URL}/hakkimda`,
+    url: buildCanonicalUrl('/hakkimda'),
     image: SITE_CONFIG.defaultOgImage,
     telephone: SITE_CONFIG.phone,
     email: SITE_CONFIG.email,

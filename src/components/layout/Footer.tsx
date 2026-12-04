@@ -59,12 +59,12 @@ export const Footer: React.FC = () => {
             <h3 className="footer__col-title">Sayfalar</h3>
             <ul className="footer__links">
               <li><Link to="/">Ana Sayfa</Link></li>
-              <li><Link to="/hakkimda">Hakkımda</Link></li>
-              <li><Link to="/danismanlik">Danışmanlık</Link></li>
-              <li><Link to="/online-danismanlik">Online Danışmanlık</Link></li>
-              <li><Link to="/akademi">Akademi</Link></li>
-              <li><Link to="/beslenme-rehberi">Beslenme Rehberi</Link></li>
-              <li><Link to="/iletisim">İletişim</Link></li>
+              <li><Link to="/hakkimda/">Hakkımda</Link></li>
+              <li><Link to="/danismanlik/">Danışmanlık</Link></li>
+              <li><Link to="/online-danismanlik/">Online Danışmanlık</Link></li>
+              <li><Link to="/akademi/">Akademi</Link></li>
+              <li><Link to="/beslenme-rehberi/">Beslenme Rehberi</Link></li>
+              <li><Link to="/iletisim/">İletişim</Link></li>
             </ul>
           </div>
 

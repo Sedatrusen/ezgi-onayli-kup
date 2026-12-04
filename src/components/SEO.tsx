@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { ALLOW_INDEXING, SITE_CONFIG, buildCanonicalUrl } from '../config/site';
 
@@ -33,6 +33,31 @@ export const SEO: React.FC<SEOProps> = ({
       ? image
       : `${SITE_CONFIG.siteUrl}${image.startsWith('/') ? '' : '/'}${image}`
     : SITE_CONFIG.defaultOgImage;
+
+  const serializedSchemas = JSON.stringify(schemas);
+  const isServer = typeof window === 'undefined';
+
+  // Manage JSON-LD cleanly in <head> on client navigation (never duplicate in <main>)
+  useEffect(() => {
+    const existing = document.head.querySelectorAll('script[type="application/ld+json"]');
+    existing.forEach((el) => el.remove());
+
+    const parsedSchemas = JSON.parse(serializedSchemas) as Record<string, unknown>[];
+    const inserted: HTMLScriptElement[] = [];
+
+    for (const schema of parsedSchemas) {
+      const script = document.createElement('script');
+      script.type = 'application/ld+json';
+      script.setAttribute('data-seo-jsonld', 'true');
+      script.textContent = JSON.stringify(schema);
+      document.head.appendChild(script);
+      inserted.push(script);
+    }
+
+    return () => {
+      inserted.forEach((el) => el.remove());
+    };
+  }, [serializedSchemas]);
 
   return (
     <Helmet>
@@ -91,12 +116,13 @@ export const SEO: React.FC<SEOProps> = ({
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={resolvedImage} />
 
-      {/* Structured Data (JSON-LD) */}
-      {schemas.map((schema, index) => (
-        <script key={index} type="application/ld+json">
-          {JSON.stringify(schema)}
-        </script>
-      ))}
+      {/* Emit JSON-LD in JSX only during SSR pre-rendering; client manages it in <head> via useEffect */}
+      {isServer &&
+        schemas.map((schema, index) => (
+          <script key={index} type="application/ld+json">
+            {JSON.stringify(schema)}
+          </script>
+        ))}
     </Helmet>
   );
 };

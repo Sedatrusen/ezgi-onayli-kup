@@ -4,12 +4,14 @@ import { Menu, X } from 'lucide-react';
 
 const navLinks = [
   { to: '/',                    label: 'Ana Sayfa' },
-  { to: '/hakkimda',            label: 'Hakkımda' },
-  { to: '/danismanlik',         label: 'Danışmanlık' },
-  { to: '/akademi',             label: 'Akademi' },
-  { to: '/beslenme-rehberi',    label: 'Beslenme Rehberi' },
-  { to: '/iletisim',            label: 'İletişim' },
+  { to: '/hakkimda/',           label: 'Hakkımda' },
+  { to: '/danismanlik/',        label: 'Danışmanlık' },
+  { to: '/akademi/',            label: 'Akademi' },
+  { to: '/beslenme-rehberi/',   label: 'Beslenme Rehberi' },
+  { to: '/iletisim/',           label: 'İletişim' },
 ];
+
+const normalizePath = (p: string) => (p.length > 1 ? p.replace(/\/+$/, '') : p);
 
 export const Navbar: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -35,7 +37,7 @@ export const Navbar: React.FC = () => {
   return (
     <>
       <nav
-        className={`navbar${scrolled ? ' navbar--scrolled' : ''}${pathname === '/akademi' ? ' navbar--dark-page' : ''}`}
+        className={`navbar${scrolled ? ' navbar--scrolled' : ''}${normalizePath(pathname) === '/akademi' ? ' navbar--dark-page' : ''}`}
         aria-label="Ana navigasyon"
       >
         <div className="container navbar__inner">
@@ -44,21 +46,24 @@ export const Navbar: React.FC = () => {
 
           {/* Desktop Nav */}
           <ul className="navbar__links" role="list">
-            {navLinks.map((link) => (
+            {navLinks.map((link) => {
+              const isActive = normalizePath(pathname) === normalizePath(link.to);
+              return (
               <li key={link.to}>
                 <Link
                   to={link.to}
-                  className={`navbar__link${pathname === link.to ? ' navbar__link--active' : ''}`}
-                  aria-current={pathname === link.to ? 'page' : undefined}
+                  className={`navbar__link${isActive ? ' navbar__link--active' : ''}`}
+                  aria-current={isActive ? 'page' : undefined}
                 >
                   {link.label}
                 </Link>
               </li>
-            ))}
+              );
+            })}
           </ul>
 
           {/* CTA Button */}
-          <Link to="/iletisim" className="btn btn-primary navbar__cta">
+          <Link to="/iletisim/" className="btn btn-primary navbar__cta">
             Bilgi Al
           </Link>
 
@@ -83,7 +88,7 @@ export const Navbar: React.FC = () => {
               <li key={link.to}>
                 <Link
                   to={link.to}
-                  className={`mobile-menu__link${pathname === link.to ? ' mobile-menu__link--active' : ''}`}
+                  className={`mobile-menu__link${normalizePath(pathname) === normalizePath(link.to) ? ' mobile-menu__link--active' : ''}`}
                 >
                   {link.label}
                 </Link>

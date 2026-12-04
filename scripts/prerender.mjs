@@ -9,6 +9,10 @@ const distDir = path.join(rootDir, 'dist');
 const publicDir = path.join(rootDir, 'public');
 const ssrTempDir = path.join(rootDir, '.ssr-temp');
 
+function tagAsPrerendered(tag) {
+  return tag.replace(/^<([a-z0-9-]+)/i, '<$1 data-prerender="true"');
+}
+
 function extractHoistedHeadTags(appHtml) {
   const extracted = [];
   let cleanHtml = appHtml;
@@ -20,7 +24,7 @@ function extractHoistedHeadTags(appHtml) {
   );
   if (leadingMatch) {
     const leadingTags = leadingMatch[0].match(hoistedRegex) || [];
-    extracted.push(...leadingTags);
+    extracted.push(...leadingTags.map(tagAsPrerendered));
     cleanHtml = cleanHtml.slice(leadingMatch[0].length);
   }
 
@@ -28,7 +32,7 @@ function extractHoistedHeadTags(appHtml) {
   const jsonLdRegex = /<script\s+type="application\/ld\+json">[\s\S]*?<\/script>/gi;
   const jsonLdMatches = cleanHtml.match(jsonLdRegex) || [];
   if (jsonLdMatches.length > 0) {
-    extracted.push(...jsonLdMatches);
+    extracted.push(...jsonLdMatches.map(tagAsPrerendered));
     cleanHtml = cleanHtml.replace(jsonLdRegex, '');
   }
 

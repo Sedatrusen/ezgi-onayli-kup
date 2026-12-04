@@ -117,7 +117,7 @@ export const NutritionGuide: React.FC = () => {
                   className="guide-card reveal"
                   style={{ animationDelay: `${i * 0.06}s` }}
                 >
-                  <Link to={`/beslenme-rehberi/${post.slug}`} className="guide-card__img-link" aria-label={post.title}>
+                  <Link to={`/beslenme-rehberi/${post.slug}/`} className="guide-card__img-link" aria-label={post.title}>
                     <div className="guide-card__img">
                       <img src={post.image} alt={post.imageAlt} loading="lazy" decoding="async" />
                       <span className="guide-card__cat-badge">{post.category}</span>
@@ -125,7 +125,7 @@ export const NutritionGuide: React.FC = () => {
                   </Link>
                   <div className="guide-card__body">
                     <h2 className="guide-card__title">
-                      <Link to={`/beslenme-rehberi/${post.slug}`}>{post.title}</Link>
+                      <Link to={`/beslenme-rehberi/${post.slug}/`}>{post.title}</Link>
                     </h2>
                     <p className="guide-card__excerpt">{post.excerpt.substring(0, 140)}…</p>
                     <div className="guide-card__meta">

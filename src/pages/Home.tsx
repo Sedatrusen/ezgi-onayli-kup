@@ -416,7 +416,7 @@ export const Home: React.FC = () => {
           <div className="blog-preview-grid reveal">
             {recentPosts.map((post) => (
               <article key={post.id} className="blog-card">
-                <Link to={`/beslenme-rehberi/${post.slug}`} className="blog-card__img-link" aria-label={post.title}>
+                <Link to={`/beslenme-rehberi/${post.slug}/`} className="blog-card__img-link" aria-label={post.title}>
                   <div className="blog-card__img">
                     <img src={post.image} alt={post.imageAlt} loading="lazy" decoding="async" />
                   </div>
@@ -424,12 +424,12 @@ export const Home: React.FC = () => {
                 <div className="blog-card__body">
                   <span className="badge badge-sage">{post.category}</span>
                   <h3 className="blog-card__title">
-                    <Link to={`/beslenme-rehberi/${post.slug}`}>{post.title}</Link>
+                    <Link to={`/beslenme-rehberi/${post.slug}/`}>{post.title}</Link>
                   </h3>
                   <p className="blog-card__excerpt">{post.excerpt.substring(0, 100)}…</p>
                   <div className="blog-card__footer">
                     <span className="blog-card__read-time">{post.readTime} dk okuma</span>
-                    <Link to={`/beslenme-rehberi/${post.slug}`} className="blog-card__cta">
+                    <Link to={`/beslenme-rehberi/${post.slug}/`} className="blog-card__cta">
                       Devamını Oku <ArrowRight size={13} />
                     </Link>
                   </div>
