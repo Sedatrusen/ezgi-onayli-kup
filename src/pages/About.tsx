@@ -100,10 +100,10 @@ export const About: React.FC = () => {
               her yerinden danışanlara online görüşme imkânı sunuyorum.
             </p>
             <div style={{ display: 'flex', gap: 'var(--space-3)', marginTop: 'var(--space-8)', flexWrap: 'wrap' }}>
-              <Link to="/danismanlik" className="btn btn-primary">
+              <Link to="/danismanlik/" className="btn btn-primary">
                 Danışmanlık Hizmetleri <ArrowRight size={16} />
               </Link>
-              <Link to="/iletisim" className="btn btn-secondary">
+              <Link to="/iletisim/" className="btn btn-secondary">
                 İletişime Geç
               </Link>
             </div>

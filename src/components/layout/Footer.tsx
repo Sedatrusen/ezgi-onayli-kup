@@ -110,11 +110,11 @@ export const Footer: React.FC = () => {
             © {year} Diyetisyen Ezgi Onaylı Küp · Tüm hakları saklıdır.
           </p>
           <div className="footer__legal">
-            <Link to="/kvkk">KVKK</Link>
+            <Link to="/kvkk/">KVKK</Link>
             <span>·</span>
-            <Link to="/gizlilik">Gizlilik Politikası</Link>
+            <Link to="/gizlilik/">Gizlilik Politikası</Link>
             <span>·</span>
-            <Link to="/cerez">Çerez Politikası</Link>
+            <Link to="/cerez/">Çerez Politikası</Link>
           </div>
           <p className="footer__made">
             <Leaf size={12} aria-hidden="true" /> Sağlıklı yaşam için

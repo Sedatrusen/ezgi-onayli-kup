@@ -12,7 +12,7 @@ export const BlogPost: React.FC = () => {
 
   useEffect(() => { window.scrollTo(0, 0); }, [slug]);
 
-  if (!post) return <Navigate to="/beslenme-rehberi" replace />;
+  if (!post) return <Navigate to="/beslenme-rehberi/" replace />;
 
   const renderInline = (text: string) => {
     const parts = text.split(/(\*\*.*?\*\*)/g);
@@ -96,7 +96,7 @@ export const BlogPost: React.FC = () => {
       {/* Back */}
       <div className="post-back-bar">
         <div className="container">
-          <Link to="/beslenme-rehberi" className="post-back-link">
+          <Link to="/beslenme-rehberi/" className="post-back-link">
             <ArrowLeft size={16} /> Beslenme Rehberi
           </Link>
         </div>
@@ -151,13 +151,13 @@ export const BlogPost: React.FC = () => {
               <h3 className="sidebar-title">Diğer Yazılar</h3>
               <div className="sidebar-posts">
                 {otherPosts.map(p => (
-                  <Link key={p.id} to={`/beslenme-rehberi/${p.slug}`} className="sidebar-post">
+                  <Link key={p.id} to={`/beslenme-rehberi/${p.slug}/`} className="sidebar-post">
                     <span className="sidebar-post__title">{p.title}</span>
                     <span className="sidebar-post__time"><Clock size={11} /> {p.readTime} dk</span>
                   </Link>
                 ))}
               </div>
-              <Link to="/beslenme-rehberi" className="btn btn-ghost btn--sm sidebar-all">
+              <Link to="/beslenme-rehberi/" className="btn btn-ghost btn--sm sidebar-all">
                 Tüm Yazılar <ArrowRight size={13} />
               </Link>
             </div>
@@ -165,7 +165,7 @@ export const BlogPost: React.FC = () => {
             <div className="sidebar-card sidebar-cta">
               <h3>Kişisel danışmanlık almak ister misiniz?</h3>
               <p>Bu içerik genel bilgilendirme amaçlıdır. Kişiye özel destek için benimle iletişime geçebilirsiniz.</p>
-              <Link to="/iletisim" className="btn btn-primary btn--sm">
+              <Link to="/iletisim/" className="btn btn-primary btn--sm">
                 Bilgi Al
               </Link>
             </div>

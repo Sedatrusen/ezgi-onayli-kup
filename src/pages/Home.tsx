@@ -136,11 +136,11 @@ export const Home: React.FC = () => {
             </p>
 
             <div className="hero__ctas justify-center">
-              <Link to="/online-danismanlik" className="btn btn-primary btn--lg hero-btn-pill" id="hero-online-btn">
+              <Link to="/online-danismanlik/" className="btn btn-primary btn--lg hero-btn-pill" id="hero-online-btn">
                 Online Danışmanlık
                 <ArrowRight size={18} />
               </Link>
-              <Link to="/iletisim" className="btn btn-secondary btn--lg hero-btn-pill" id="hero-contact-btn">
+              <Link to="/iletisim/" className="btn btn-secondary btn--lg hero-btn-pill" id="hero-contact-btn">
                 Benimle İletişime Geç
               </Link>
             </div>
@@ -238,7 +238,7 @@ export const Home: React.FC = () => {
               </div>
 
               <div className="about-preview__actions pt-2">
-                <Link to="/hakkimda" className="btn btn-sage btn--lg" id="about-preview-btn">
+                <Link to="/hakkimda/" className="btn btn-sage btn--lg" id="about-preview-btn">
                   Hakkımda Daha Fazla
                   <ArrowRight size={16} />
                 </Link>
@@ -298,7 +298,7 @@ export const Home: React.FC = () => {
                     </li>
                   ))}
                 </ul>
-                <Link to="/danismanlik" className="btn btn-sage" id="face-to-face-btn">
+                <Link to="/danismanlik/" className="btn btn-sage" id="face-to-face-btn">
                   Detaylı Bilgi <ArrowRight size={15} />
                 </Link>
               </div>
@@ -328,7 +328,7 @@ export const Home: React.FC = () => {
                     </li>
                   ))}
                 </ul>
-                <Link to="/online-danismanlik" className="btn btn-primary" id="online-consulting-btn">
+                <Link to="/online-danismanlik/" className="btn btn-primary" id="online-consulting-btn">
                   Detaylı Bilgi <ArrowRight size={15} />
                 </Link>
               </div>
@@ -439,7 +439,7 @@ export const Home: React.FC = () => {
           </div>
 
           <div className="text-center mt-12 reveal">
-            <Link to="/beslenme-rehberi" className="btn btn-ghost btn--lg" id="all-posts-btn">
+            <Link to="/beslenme-rehberi/" className="btn btn-ghost btn--lg" id="all-posts-btn">
               Tüm Yazıları Gör <ArrowRight size={16} />
             </Link>
           </div>
@@ -563,7 +563,7 @@ export const Home: React.FC = () => {
                   </div>
                 ))}
               </div>
-              <Link to="/akademi" className="btn btn--lg academy-teaser__btn" id="academy-teaser-btn">
+              <Link to="/akademi/" className="btn btn--lg academy-teaser__btn" id="academy-teaser-btn">
                 Akademiye Göz At <ArrowRight size={18} />
               </Link>
             </div>
@@ -616,7 +616,7 @@ export const Home: React.FC = () => {
               >
                 WhatsApp ile Yaz
               </a>
-              <Link to="/iletisim" className="btn btn-secondary btn--lg" id="contact-cta-btn">
+              <Link to="/iletisim/" className="btn btn-secondary btn--lg" id="contact-cta-btn">
                 Randevu Talebi
               </Link>
             </div>

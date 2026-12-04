@@ -95,7 +95,7 @@ export const Navbar: React.FC = () => {
               </li>
             ))}
             <li>
-              <Link to="/iletisim" className="btn btn-primary mobile-menu__cta">
+              <Link to="/iletisim/" className="btn btn-primary mobile-menu__cta">
                 Bilgi Al
               </Link>
             </li>

@@ -116,7 +116,7 @@ export const Consulting: React.FC = () => {
               ))}
             </ul>
             <div style={{ display: 'flex', gap: 'var(--space-3)', marginTop: 'var(--space-8)', flexWrap: 'wrap' }}>
-              <Link to="/iletisim" className="btn btn-sage btn--lg" id="face-consult-apply-btn">
+              <Link to="/iletisim/" className="btn btn-sage btn--lg" id="face-consult-apply-btn">
                 Bilgi Al / Başvur <ArrowRight size={16} />
               </Link>
             </div>
@@ -152,10 +152,10 @@ export const Consulting: React.FC = () => {
               ))}
             </ul>
             <div style={{ display: 'flex', gap: 'var(--space-3)', marginTop: 'var(--space-8)', flexWrap: 'wrap' }}>
-              <Link to="/online-danismanlik" className="btn btn-primary btn--lg" id="online-consult-detail-btn">
+              <Link to="/online-danismanlik/" className="btn btn-primary btn--lg" id="online-consult-detail-btn">
                 Detaylı Bilgi <ArrowRight size={16} />
               </Link>
-              <Link to="/iletisim" className="btn btn-secondary btn--lg">
+              <Link to="/iletisim/" className="btn btn-secondary btn--lg">
                 Bilgi Al
               </Link>
             </div>
