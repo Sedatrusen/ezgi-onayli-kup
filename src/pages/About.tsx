@@ -6,13 +6,39 @@ import { SEO } from '../components/SEO';
 import { buildPersonSchema, buildBreadcrumbSchema } from '../config/site';
 
 const education = [
-  { year: '20XX', title: 'Beslenme ve Diyetetik Lisans', institution: 'Üniversite Adı', desc: 'Beslenme bilimleri alanında lisans eğitimi tamamlandı.' },
-  { year: '20XX', title: 'Yüksek Lisans / Uzmanlık Eğitimi', institution: 'Kurum Adı', desc: 'Yeme davranışı ve kilo yönetimi üzerine ileri çalışmalar.' },
+  {
+    year: '2015–2019',
+    title: 'Beslenme ve Diyetetik Lisans',
+    institution: 'İstanbul Gelişim Üniversitesi',
+    desc: 'Sağlık Bilimleri Fakültesi Beslenme ve Diyetetik bölümünden Temmuz 2019\'da mezun oldu.',
+  },
+  {
+    year: '2018–2019',
+    title: 'Klinik & Bariatrik Staj Deneyimleri',
+    institution: 'Özel Avicenna Hastanesi · Özel Medifit Kliniği · İstanbul Bariatrics (Acıbadem Fulya)',
+    desc: 'Lisans eğitimi süresince klinik beslenme, obezite ve bariatrik cerrahi beslenmesi alanlarında uygulamalı hastane ve klinik stajlarını tamamladı.',
+  },
 ];
 
 const career = [
-  { year: '20XX–20XX', title: 'Klinik Diyetisyen', institution: 'Kurum Adı', desc: 'Klinik beslenme alanında çalışmalar.' },
-  { year: '20XX–Halen', title: 'Serbest Diyetisyen', institution: 'Ezgi Onaylı Küp Kliniği — Yalova', desc: 'Yüz yüze ve online beslenme danışmanlığı hizmetleri.' },
+  {
+    year: '2020–2021',
+    title: 'Diyetisyen',
+    institution: 'FullFit Sağlıklı Yaşam ve Spor Merkezi',
+    desc: 'Sporcu beslenmesi, vücut kompozisyonu takibi ve sağlıklı yaşam danışmanlığı alanlarında görev aldı.',
+  },
+  {
+    year: '2021',
+    title: 'Hastane & Bariatrik Cerrahi Diyetisyeni',
+    institution: 'Yalova Özel Atakent Hastanesi',
+    desc: 'Hastalıklarda tıbbi beslenme tedavisi, obezite ve bariatrik cerrahi beslenmesi, gebelik ve emzirme dönemi beslenmesi, anne-çocuk ve adölesan beslenmesi ile kurumsal beslenme alanlarında çalıştı.',
+  },
+  {
+    year: 'Halen',
+    title: 'Kurucu Diyetisyen',
+    institution: 'Diyetisyen Ezgi Onaylı Küp Kliniği — Yalova Merkez (Life 226)',
+    desc: 'Yalova\'da yüz yüze ve Türkiye\'nin her yerinden online beslenme danışmanlığı; sürdürülebilir kilo yönetimi ve yeme davranışı odaklı bütüncül beslenme hizmetleri sunuyor.',
+  },
 ];
 
 const values = [
@@ -38,10 +64,10 @@ export const About: React.FC = () => {
     <>
       <SEO
         title="Hakkımda | Yalova Diyetisyen Ezgi Onaylı Küp"
-        description="Yalova Diyetisyen Ezgi Onaylı Küp hakkında: beslenme felsefesi, eğitim geçmişi, mesleki deneyimi ve Yalova kliniğinde yüz yüze & online beslenme danışmanlığı yaklaşımı."
+        description="İstanbul Gelişim Üniversitesi Beslenme ve Diyetetik mezunu Yalova Diyetisyen Ezgi Onaylı Küp: hastane, bariatrik cerrahi, sporcu beslenmesi ve Yalova kliniği deneyimi."
         path="/hakkimda"
         type="profile"
-        keywords="diyetisyen ezgi onaylı küp, yalova diyetisyen kimdir, yalova beslenme ve diyetetik, yeme davranışı diyetisyeni"
+        keywords="diyetisyen ezgi onaylı küp, yalova diyetisyen kimdir, istanbul gelişim üniversitesi beslenme ve diyetetik, yalova bariatrik cerrahi diyetisyeni, yeme davranışı diyetisyeni"
         schemas={[
           buildPersonSchema(),
           buildBreadcrumbSchema([
@@ -74,6 +100,8 @@ export const About: React.FC = () => {
               src={faceToFace}
               alt="Diyetisyen Ezgi Onaylı Küp — Yalova Kliniği"
               className="about-intro__img-el"
+              width={600}
+              height={800}
               style={{ objectPosition: 'center 68%' }}
               loading="lazy"
               decoding="async"

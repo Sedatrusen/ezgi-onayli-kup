@@ -185,12 +185,13 @@ function generateLlmsTxt(siteConfig, posts, buildCanonicalUrl) {
 > Yalova Merkez'de (Bağlarbaşı Mahallesi, Life 226) yüz yüze beslenme danışmanlığı ve Türkiye genelinde online diyetisyen hizmeti sunan Diyetisyen Ezgi Onaylı Küp'ün resmi web sitesi. Yaklaşım: yeme davranışında beden ve zihin bütünlüğü, yasaksız ve sürdürülebilir kilo yönetimi.
 
 ## Klinik ve İletişim Bilgileri (NAP)
-- **Uzman:** Diyetisyen ${siteConfig.personName}
+- **Uzman:** Diyetisyen ${siteConfig.personName} (${siteConfig.almaMater.name} — ${siteConfig.almaMater.department})
 - **Adres:** ${siteConfig.address.streetAddress}, ${siteConfig.address.postalCode} ${siteConfig.address.addressLocality}, Türkiye
 - **Hizmet Bölgeleri:** ${siteConfig.areaServed.join(', ')}
 - **Telefon / WhatsApp:** ${siteConfig.phoneDisplay} (${siteConfig.whatsappUrl})
 - **E-posta:** ${siteConfig.email}
 - **Instagram:** ${siteConfig.instagramUrl} (${siteConfig.instagramHandle})
+- **LinkedIn:** ${siteConfig.linkedinUrl}
 - **Google Haritalar & Değerlendirmeler:** ${siteConfig.googleRating.toFixed(1)} / 5 (${siteConfig.googleReviewsCount} Google yorumu) — ${siteConfig.googleProfileUrl}
 
 ## Hizmetler

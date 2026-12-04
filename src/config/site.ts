@@ -37,6 +37,12 @@ export const SITE_CONFIG = {
   email: 'dytezgionayli@gmail.com',
   instagramUrl: 'https://www.instagram.com/diyetisyenezgionayli/',
   instagramHandle: '@diyetisyenezgionayli',
+  linkedinUrl: 'https://www.linkedin.com/in/ezgi-onayl%C4%B1-04308921b/',
+  almaMater: {
+    name: 'İstanbul Gelişim Üniversitesi',
+    department: 'Beslenme ve Diyetetik (2015–2019)',
+    url: 'https://www.gelisim.edu.tr/',
+  },
   defaultOgImage: `${SITE_URL}/og-image.jpg`,
   address: {
     streetAddress: 'Bağlarbaşı Mah. Başçılar Sok. No:1 Daire:9 (Life 226)',
@@ -77,6 +83,11 @@ export const SITE_CONFIG = {
     'Sağlıklı Beslenme Danışmanlığı',
     'Online Diyetisyen Danışmanlığı',
     'Akdeniz Tipi Beslenme',
+    'Bariatrik ve Obezite Cerrahisi Beslenmesi',
+    'Hastalıklarda Tıbbi Beslenme Tedavisi',
+    'Gebelik ve Emzirme Dönemi Beslenmesi',
+    'Anne-Çocuk ve Adölesan Beslenmesi',
+    'Sporcu Beslenmesi',
   ],
   servicesCatalog: [
     {
@@ -225,7 +236,12 @@ export function buildPersonSchema() {
     image: SITE_CONFIG.defaultOgImage,
     telephone: SITE_CONFIG.phone,
     email: SITE_CONFIG.email,
-    sameAs: [SITE_CONFIG.instagramUrl, SITE_CONFIG.googleProfileUrl],
+    sameAs: [SITE_CONFIG.instagramUrl, SITE_CONFIG.linkedinUrl, SITE_CONFIG.googleProfileUrl],
+    alumniOf: {
+      '@type': 'CollegeOrUniversity',
+      name: SITE_CONFIG.almaMater.name,
+      sameAs: SITE_CONFIG.almaMater.url,
+    },
     knowsAbout: SITE_CONFIG.specialties,
     worksFor: {
       '@id': `${SITE_URL}/#clinic`,

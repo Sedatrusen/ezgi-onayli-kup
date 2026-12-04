@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight, Leaf, Monitor, MapPin, Sparkles, BookOpen,
@@ -58,6 +58,24 @@ const services = [
 const recentPosts = blogPosts.slice(0, 4);
 
 export const Home: React.FC = () => {
+  const [instaStats, setInstaStats] = useState({ followers: '1.417', follows: '1.181' });
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch('https://feeds.behold.so/5tcJsdosJ80J99KIq1dP', { signal: controller.signal })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data?.followersCount && data?.followsCount) {
+          setInstaStats({
+            followers: Number(data.followersCount).toLocaleString('tr-TR'),
+            follows: Number(data.followsCount).toLocaleString('tr-TR'),
+          });
+        }
+      })
+      .catch(() => {});
+    return () => controller.abort();
+  }, []);
+
   useEffect(() => {
     const els = document.querySelectorAll('.reveal');
     const obs = new IntersectionObserver(
@@ -200,6 +218,8 @@ export const Home: React.FC = () => {
                   src={faceToFace}
                   alt="Yalova Diyetisyen Ezgi Onaylı Küp — Klinik ortamı"
                   className="about-preview__img"
+                  width={600}
+                  height={800}
                   style={{ objectPosition: 'center 68%' }}
                   loading="lazy"
                   decoding="async"
@@ -282,6 +302,8 @@ export const Home: React.FC = () => {
                 <img
                   src={faceToFace}
                   alt="Yüz yüze beslenme danışmanlığı — Yalova diyetisyen kliniği"
+                  width={600}
+                  height={440}
                   style={{ objectPosition: 'center 72%' }}
                   loading="lazy"
                   decoding="async"
@@ -313,6 +335,8 @@ export const Home: React.FC = () => {
                 <img
                   src={onlineConsulting}
                   alt="Online diyetisyen danışmanlığı — görüntülü beslenme görüşmesi"
+                  width={600}
+                  height={440}
                   loading="lazy"
                   decoding="async"
                 />
@@ -418,7 +442,7 @@ export const Home: React.FC = () => {
               <article key={post.id} className="blog-card">
                 <Link to={`/beslenme-rehberi/${post.slug}/`} className="blog-card__img-link" aria-label={post.title}>
                   <div className="blog-card__img">
-                    <img src={post.image} alt={post.imageAlt} loading="lazy" decoding="async" />
+                    <img src={post.image} alt={post.imageAlt} width={400} height={260} loading="lazy" decoding="async" />
                   </div>
                 </Link>
                 <div className="blog-card__body">
@@ -463,20 +487,16 @@ export const Home: React.FC = () => {
             <div className="insta-header-row">
               <div className="insta-avatar-col">
                 <div className="insta-story-ring">
-                  <img src={instaProfile} alt="Yalova Diyetisyen Ezgi Onaylı Küp" className="insta-profile-photo" loading="lazy" decoding="async" />
+                  <img src={instaProfile} alt="Yalova Diyetisyen Ezgi Onaylı Küp" className="insta-profile-photo" width={88} height={88} loading="lazy" decoding="async" />
                 </div>
               </div>
               <div className="insta-counts-col">
                 <div className="insta-stat flex-col">
-                  <span className="stat-num">1.240</span>
-                  <span className="stat-label">gönderi</span>
-                </div>
-                <div className="insta-stat flex-col">
-                  <span className="stat-num">15.8k</span>
+                  <span className="stat-num">{instaStats.followers}</span>
                   <span className="stat-label">takipçi</span>
                 </div>
                 <div className="insta-stat flex-col">
-                  <span className="stat-num">480</span>
+                  <span className="stat-num">{instaStats.follows}</span>
                   <span className="stat-label">takip</span>
                 </div>
               </div>

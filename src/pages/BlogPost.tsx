@@ -124,7 +124,7 @@ export const BlogPost: React.FC = () => {
             <h1 className="post-title" itemProp="headline">{post.title}</h1>
             <p className="post-excerpt" itemProp="description">{post.excerpt}</p>
             <div className="post-author" itemProp="author" itemScope itemType="https://schema.org/Person">
-              <div className="post-author__avatar">EÖ</div>
+              <div className="post-author__avatar">EO</div>
               <div>
                 <span itemProp="name" className="post-author__name">Diyetisyen Ezgi Onaylı Küp</span>
                 <span className="post-author__role">Diyetisyen</span>

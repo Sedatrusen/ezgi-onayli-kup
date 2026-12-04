@@ -216,6 +216,8 @@ export const GoogleReviews: React.FC = () => {
                         src={review.avatarUrl!}
                         alt={review.authorName}
                         className="greview-card__avatar"
+                        width={42}
+                        height={42}
                         loading="lazy"
                         decoding="async"
                         referrerPolicy="no-referrer"
