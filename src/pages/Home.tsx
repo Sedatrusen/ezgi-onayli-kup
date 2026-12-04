@@ -107,12 +107,12 @@ export const Home: React.FC = () => {
       <section className="hero" aria-label="Ana başlık bölümü">
         {/* Top-Left Soft Olive Plant Branch Image Overlay */}
         <div className="hero-top-left-plant" aria-hidden="true">
-          <img src={heroPlantTopleft} alt="" className="hero-plant-img" />
+          <img src={heroPlantTopleft} alt="" width={320} height={320} decoding="async" className="hero-plant-img" />
         </div>
 
         {/* Bottom-Right Soft Sea Waves & Sandy Beach Image Layer */}
         <div className="hero-bottom-right-sea" aria-hidden="true">
-          <img src={heroSeaBottomright} alt="" className="hero-sea-img" />
+          <img src={heroSeaBottomright} alt="" width={780} height={520} decoding="async" className="hero-sea-img" />
         </div>
 
         <div className="container hero__inner">

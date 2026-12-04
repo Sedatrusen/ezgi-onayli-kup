@@ -104,7 +104,7 @@ export const BlogPost: React.FC = () => {
 
       {/* Hero Image */}
       <div className="post-hero">
-        <img src={post.image} alt={post.imageAlt} className="post-hero-img" />
+        <img src={post.image} alt={post.imageAlt} width={1200} height={600} decoding="async" className="post-hero-img" />
         <div className="post-hero-overlay" aria-hidden="true" />
       </div>
 
