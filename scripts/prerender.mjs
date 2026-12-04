@@ -137,7 +137,8 @@ Sitemap: ${siteUrl}/sitemap.xml
 }
 
 function generateRssXml(siteConfig, posts, buildCanonicalUrl) {
-  const now = new Date().toUTCString();
+  const latestDate = posts[0]?.updatedAt || posts[0]?.publishedAt || '2026-12-01';
+  const lastBuildDate = new Date(`${latestDate}T09:00:00+03:00`).toUTCString();
   const items = posts
     .map((post) => {
       const link = buildCanonicalUrl(`/beslenme-rehberi/${post.slug}`);
@@ -161,7 +162,7 @@ function generateRssXml(siteConfig, posts, buildCanonicalUrl) {
     <atom:link href="${escapeXml(`${siteConfig.siteUrl}/rss.xml`)}" rel="self" type="application/rss+xml" />
     <description>${escapeXml("Yalova Diyetisyen Ezgi Onaylı Küp'ten bilimsel temelli beslenme yazıları, yeme davranışı ve sürdürülebilir kilo yönetimi rehberleri.")}</description>
     <language>tr-TR</language>
-    <lastBuildDate>${now}</lastBuildDate>
+    <lastBuildDate>${lastBuildDate}</lastBuildDate>
 ${items}
   </channel>
 </rss>
@@ -301,7 +302,7 @@ async function syncFeaturableReviewsSnapshot() {
 async function run() {
   await syncFeaturableReviewsSnapshot();
   console.log('🔨 SSR paketi derleniyor (pre-rendering)...');
-  execSync('npx vite build --ssr src/entry-server.tsx --outDir .ssr-temp', {
+  execSync('npx vite build --ssr src/entry-server.ts --outDir .ssr-temp', {
     cwd: rootDir,
     stdio: 'inherit',
   });

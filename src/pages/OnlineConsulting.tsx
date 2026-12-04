@@ -118,6 +118,10 @@ export const OnlineConsulting: React.FC = () => {
             <img
               src={onlineConsulting}
               alt="Online beslenme danışmanlığı — video görüşme"
+              width={600}
+              height={450}
+              loading="lazy"
+              decoding="async"
               style={{ width: '100%', borderRadius: 'var(--radius-xl)', boxShadow: 'var(--shadow-xl)', objectFit: 'cover', aspectRatio: '4/3' }}
             />
           </div>

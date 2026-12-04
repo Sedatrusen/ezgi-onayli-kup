@@ -119,7 +119,7 @@ export const NutritionGuide: React.FC = () => {
                 >
                   <Link to={`/beslenme-rehberi/${post.slug}/`} className="guide-card__img-link" aria-label={post.title}>
                     <div className="guide-card__img">
-                      <img src={post.image} alt={post.imageAlt} loading="lazy" decoding="async" />
+                      <img src={post.image} alt={post.imageAlt} width={400} height={260} loading="lazy" decoding="async" />
                       <span className="guide-card__cat-badge">{post.category}</span>
                     </div>
                   </Link>

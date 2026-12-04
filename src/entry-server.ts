@@ -1,3 +1,4 @@
+import { createElement } from 'react';
 import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router-dom';
 import { HelmetProvider, type HelmetServerState } from 'react-helmet-async';
@@ -39,23 +40,27 @@ export function render(routePath: string) {
   const fullLocation = routePath === '/' ? `${baseUrl}/` : `${baseUrl}${routePath}`;
 
   const html = renderToString(
-    <HelmetProvider context={helmetContext}>
-      <StaticRouter basename={baseUrl || '/'} location={fullLocation}>
-        <AppRoutes />
-      </StaticRouter>
-    </HelmetProvider>
+    createElement(
+      HelmetProvider,
+      { context: helmetContext },
+      createElement(
+        StaticRouter,
+        { basename: baseUrl || '/', location: fullLocation },
+        createElement(AppRoutes)
+      )
+    )
   );
 
   const { helmet } = helmetContext;
   const headTags = helmet
     ? [
-      helmet.title.toString(),
-      helmet.meta.toString(),
-      helmet.link.toString(),
-      helmet.script.toString(),
-    ]
-      .filter(Boolean)
-      .join('\n    ')
+        helmet.title.toString(),
+        helmet.meta.toString(),
+        helmet.link.toString(),
+        helmet.script.toString(),
+      ]
+        .filter(Boolean)
+        .join('\n    ')
     : '';
 
   return { html, headTags };

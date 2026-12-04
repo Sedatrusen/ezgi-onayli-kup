@@ -91,6 +91,8 @@ export const Consulting: React.FC = () => {
               src={faceToFace}
               alt="Yüz yüze danışmanlık — Yalova kliniği ortamı"
               className="consulting-img"
+              width={600}
+              height={450}
               style={{ objectPosition: 'center 72%' }}
               loading="lazy"
               decoding="async"
@@ -165,6 +167,10 @@ export const Consulting: React.FC = () => {
               src={onlineConsulting}
               alt="Online danışmanlık — video görüşme"
               className="consulting-img"
+              width={600}
+              height={450}
+              loading="lazy"
+              decoding="async"
             />
           </div>
         </div>
