@@ -31,7 +31,7 @@ const career = [
     year: '2021',
     title: 'Hastane & Bariatrik Cerrahi Diyetisyeni',
     institution: 'Yalova Özel Atakent Hastanesi',
-    desc: 'Hastalıklarda tıbbi beslenme tedavisi, obezite ve bariatrik cerrahi beslenmesi, gebelik ve emzirme dönemi beslenmesi, anne-çocuk ve adölesan beslenmesi ile kurumsal beslenme alanlarında çalıştı.',
+    desc: 'Hekim tanısı ve yönlendirmesi doğrultusunda hastalıklarda tıbbi beslenme desteği, obezite ve bariatrik cerrahi beslenmesi, gebelik ve emzirme dönemi beslenmesi, anne-çocuk ve adölesan beslenmesi ile kurumsal beslenme alanlarında çalıştı.',
   },
   {
     year: 'Halen',

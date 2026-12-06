@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, ExternalLink, PenLine, Star } from 'lucide-react';
 import fallbackData from '../data/googleReviewsFallback.json';
 import { SITE_CONFIG } from '../config/site';
+import { isCompliantReview, normalizeReviewText } from '../utils/reviewCompliance';
 
 export interface GoogleReviewItem {
   id: string;
@@ -82,7 +83,9 @@ export const GoogleReviews: React.FC = () => {
     rating: fallbackData.rating,
     reviewsCount: fallbackData.reviewsCount,
     writeAReviewUri: fallbackData.writeAReviewUri,
-    reviews: fallbackData.reviews,
+    reviews: fallbackData.reviews
+      .map((r) => ({ ...r, text: normalizeReviewText(r.text) }))
+      .filter((r) => isCompliantReview(r.text)),
   }));
   const [pageIndex, setPageIndex] = useState(0);
   const [expandedIds, setExpandedIds] = useState<Record<string, boolean>>({});
@@ -109,10 +112,10 @@ export const GoogleReviews: React.FC = () => {
             avatarUrl: r.author?.avatarUrl || null,
             rating: r.rating?.value || 5,
             // Prefer original Turkish text over Featurable's English auto-translation
-            text: (r.originalText || r.text || '').trim(),
+            text: normalizeReviewText(r.originalText || r.text || ''),
             publishedAt: r.publishedAt || '',
           }))
-          .filter((r) => r.text.length > 0);
+          .filter((r) => isCompliantReview(r.text));
 
         if (parsed.length > 0) {
           setData({
@@ -153,7 +156,7 @@ export const GoogleReviews: React.FC = () => {
           </h2>
           <p className="section-subtitle">
             Yalova kliniğimizde yüz yüze ve online beslenme danışmanlığı alan danışanlarımızın
-            doğrulanmış Google Haritalar yorumları.
+            iletişim ve süreç deneyimine dair Google Haritalar yorumları.
           </p>
         </div>
 

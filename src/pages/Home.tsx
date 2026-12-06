@@ -660,8 +660,8 @@ export const Home: React.FC = () => {
                 Yalova Merkez'de <em>Yüz Yüze</em> Beslenme Danışmanlığı
               </h2>
               <p className="yalova-local-desc">
-                İstanbul Gelişim Üniversitesi Beslenme ve Diyetetik mezunu ve Yalova Özel Atakent
-                Hastanesi klinik deneyimine sahip <strong>Diyetisyen Ezgi Onaylı Küp</strong> olarak;
+                İstanbul Gelişim Üniversitesi Beslenme ve Diyetetik mezunu, hastane ve klinik
+                deneyimine sahip <strong>Diyetisyen Ezgi Onaylı Küp</strong> olarak;
                 <strong> Yalova Merkez Bağlarbaşı Mahallesi (Life 226)</strong> kliniğimde yüz yüze,
                 Türkiye'nin her yerinden ise görüntülü online beslenme danışmanlığı sunuyorum.
               </p>

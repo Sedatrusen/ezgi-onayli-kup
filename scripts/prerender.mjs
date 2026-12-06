@@ -260,6 +260,25 @@ function writeBoth(filename, content) {
   fs.writeFileSync(path.join(publicDir, filename), content, 'utf-8');
 }
 
+const DISALLOWED_REVIEW_PATTERNS = [
+  /\d/,
+  /(?:saf\s*yağ|yağdan|yağ\s*yakt|kilo\s*verdim|kiloya\s*düşt|kiloydum|vermesinde|bir\s*buçuk\s*ay|ikinci\s*hafta|\bkg\b)/i,
+  /(?:sihirli|mucize|garanti|kesin\s*sonuç|psikiyatr|tedavi\s*etti|kesinlikle\s*aç)/i,
+];
+
+function normalizeReviewText(raw) {
+  return String(raw || '')
+    .trim()
+    .replace(/^[“"']+\s*|\s*[”"']+$/g, '')
+    .trim();
+}
+
+function isCompliantReview(text) {
+  const normalized = normalizeReviewText(text);
+  if (!normalized) return false;
+  return !DISALLOWED_REVIEW_PATTERNS.some((pattern) => pattern.test(normalized));
+}
+
 async function syncFeaturableReviewsSnapshot() {
   const apiUrl = 'https://api.featurable.com/v2/widgets/bb40c351-66f4-4a39-8f88-d37b86f41db0';
   const fallbackFile = path.join(rootDir, 'src', 'data', 'googleReviewsFallback.json');
@@ -278,10 +297,10 @@ async function syncFeaturableReviewsSnapshot() {
         authorName: r.author?.name?.trim() || 'Danışan',
         avatarUrl: r.author?.avatarUrl || null,
         rating: r.rating?.value || 5,
-        text: (r.originalText || r.text || '').trim(),
+        text: normalizeReviewText(r.originalText || r.text || ''),
         publishedAt: r.publishedAt || '',
       }))
-      .filter((r) => r.text.length > 0);
+      .filter((r) => isCompliantReview(r.text));
     if (!reviews.length) return;
     const out = {
       rating: w.gbpLocationSummary?.rating ?? 5,
@@ -292,7 +311,7 @@ async function syncFeaturableReviewsSnapshot() {
     };
     fs.writeFileSync(fallbackFile, `${JSON.stringify(out, null, 2)}\n`, 'utf-8');
     console.log(
-      `  ✓ Google yorumları Featurable'dan güncellendi (${out.rating}/5 · ${out.reviewsCount} yorum)`
+      `  ✓ Google yorumları Featurable'dan güncellendi (${out.rating}/5 · ${out.reviewsCount} toplam, ${reviews.length} mevzuata uygun yorum gösteriliyor)`
     );
   } catch {
     // Offline build or temporary network issue: keep existing verified snapshot

@@ -84,7 +84,7 @@ export const SITE_CONFIG = {
     'Online Diyetisyen Danışmanlığı',
     'Akdeniz Tipi Beslenme',
     'Bariatrik ve Obezite Cerrahisi Beslenmesi',
-    'Hastalıklarda Tıbbi Beslenme Tedavisi',
+    'Hekim Yönlendirmesiyle Tıbbi Beslenme Desteği',
     'Gebelik ve Emzirme Dönemi Beslenmesi',
     'Anne-Çocuk ve Adölesan Beslenmesi',
     'Sporcu Beslenmesi',
