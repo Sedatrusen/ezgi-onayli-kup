@@ -21,6 +21,6 @@ Kilo vermekte zorlanma, özellikle yemeklerden sonra gelen yoğun yorgunluk ve a
 
 ## Yalova'da Kişiye Özel Beslenme Takibi
 
-Yalova Merkez (Bağlarbaşı, Life 226) kliniğimizde kan bulgularınız, yeme davranışınız ve günlük yaşam temponuz birlikte değerlendirilerek tamamen size özel, uzun vadede koruyabileceğiniz bir beslenme planı hazırlanır. Çiftlikköy, Çınarcık, Termal ve Altınova'dan yüz yüze; Türkiye'nin her yerinden online olarak danışmanlık alabilirsiniz.
+Yalova Merkez (Bağlarbaşı, Life 226) ofisimizde kan bulgularınız, yeme davranışınız ve günlük yaşam temponuz birlikte değerlendirilerek tamamen size özel, uzun vadede koruyabileceğiniz bir beslenme planı hazırlanır. Çiftlikköy, Çınarcık, Termal ve Altınova'dan yüz yüze; Türkiye'nin her yerinden online olarak danışmanlık alabilirsiniz.
 
 *Bu içerik genel bilgilendirme amaçlıdır. İnsülin direnci tanı ve tıbbi tedavisi hekim kontrolünde yürütülmelidir.*

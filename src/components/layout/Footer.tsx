@@ -104,6 +104,12 @@ export const Footer: React.FC = () => {
         {/* Divider */}
         <div className="footer__divider" />
 
+        {/* Regulatory Health Disclaimer */}
+        <p className="footer__disclaimer">
+          Bu web sitesinde yer alan içerikler yalnızca genel bilgilendirme amaçlıdır; tanı ve tedavi
+          yerine geçmez. Sağlık durumunuz için mutlaka hekiminize başvurunuz. · Son güncelleme: Aralık 2026
+        </p>
+
         {/* Bottom */}
         <div className="footer__bottom">
           <p>
@@ -246,7 +252,16 @@ export const Footer: React.FC = () => {
         .footer__divider {
           height: 1px;
           background: rgba(91, 191, 181, 0.12);
-          margin-bottom: var(--space-6);
+          margin-bottom: var(--space-5);
+        }
+
+        .footer__disclaimer {
+          font-size: var(--text-xs);
+          line-height: 1.65;
+          color: rgba(250, 247, 242, 0.5);
+          text-align: center;
+          max-width: 780px;
+          margin: 0 auto var(--space-5);
         }
 
         .footer__bottom {

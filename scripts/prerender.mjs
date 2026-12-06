@@ -181,12 +181,12 @@ function generateLlmsTxt(siteConfig, posts, buildCanonicalUrl) {
     .map((svc) => `- **${svc.name}** (${svc.area}): ${svc.description}`)
     .join('\n');
 
-  return `# ${siteConfig.brandName} — Yalova Diyetisyen Kliniği
+  return `# ${siteConfig.brandName} — Yalova Beslenme ve Diyet Danışmanlık Ofisi
 
 > Yalova Merkez'de (Bağlarbaşı Mahallesi, Life 226) yüz yüze beslenme danışmanlığı ve Türkiye genelinde online diyetisyen hizmeti sunan Diyetisyen Ezgi Onaylı Küp'ün resmi web sitesi. Yaklaşım: yeme davranışında beden ve zihin bütünlüğü, yasaksız ve sürdürülebilir kilo yönetimi.
 
-## Klinik ve İletişim Bilgileri (NAP)
-- **Uzman:** Diyetisyen ${siteConfig.personName} (${siteConfig.almaMater.name} — ${siteConfig.almaMater.department})
+## Ofis ve İletişim Bilgileri (NAP)
+- **Meslek Mensubu:** Diyetisyen ${siteConfig.personName} (${siteConfig.almaMater.name} — ${siteConfig.almaMater.department})
 - **Adres:** ${siteConfig.address.streetAddress}, ${siteConfig.address.postalCode} ${siteConfig.address.addressLocality}, Türkiye
 - **Hizmet Bölgeleri:** ${siteConfig.areaServed.join(', ')}
 - **Telefon / WhatsApp:** ${siteConfig.phoneDisplay} (${siteConfig.whatsappUrl})
@@ -199,11 +199,11 @@ function generateLlmsTxt(siteConfig, posts, buildCanonicalUrl) {
 ${servicesList}
 
 ## Temel Sayfalar
-- [Ana Sayfa](${buildCanonicalUrl('/')}): Yalova diyetisyen kliniği özeti, hizmetler, sık sorulan sorular ve randevu bağlantıları.
+- [Ana Sayfa](${buildCanonicalUrl('/')}): Yalova beslenme ve diyet danışmanlık ofisi özeti, hizmetler, sık sorulan sorular ve randevu bağlantıları.
 - [Hakkımda](${buildCanonicalUrl('/hakkimda')}): Diyetisyen Ezgi Onaylı Küp'ün beslenme felsefesi ve yaklaşımı.
-- [Yüz Yüze & Online Danışmanlık](${buildCanonicalUrl('/danismanlik')}): Yalova Merkez kliniğinde yüz yüze danışmanlık ve süreç adımları.
+- [Yüz Yüze & Online Danışmanlık](${buildCanonicalUrl('/danismanlik')}): Yalova Merkez ofisinde yüz yüze danışmanlık ve süreç adımları.
 - [Online Danışmanlık](${buildCanonicalUrl('/online-danismanlik')}): Türkiye'nin her yerinden görüntülü online diyetisyen başvuru ve takip süreci.
-- [İletişim & Randevu](${buildCanonicalUrl('/iletisim')}): Yalova klinik adresi, harita, telefon, WhatsApp ve iletişim formu.
+- [İletişim & Randevu](${buildCanonicalUrl('/iletisim')}): Yalova ofis adresi, harita, telefon, WhatsApp ve iletişim formu.
 - [Beslenme Rehberi](${buildCanonicalUrl('/beslenme-rehberi')}): Bilimsel temelli beslenme yazıları ve rehberler.
 - [Akademi](${buildCanonicalUrl('/akademi')}): Beslenme eğitimleri, rehberler ve dijital içerikler.
 

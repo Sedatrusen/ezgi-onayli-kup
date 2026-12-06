@@ -36,7 +36,7 @@ const career = [
   {
     year: 'Halen',
     title: 'Kurucu Diyetisyen',
-    institution: 'Diyetisyen Ezgi Onaylı Küp Kliniği — Yalova Merkez (Life 226)',
+    institution: 'Diyetisyen Ezgi Onaylı Küp Beslenme ve Diyet Danışmanlık Ofisi — Yalova Merkez (Life 226)',
     desc: 'Yalova\'da yüz yüze ve Türkiye\'nin her yerinden online beslenme danışmanlığı; sürdürülebilir kilo yönetimi ve yeme davranışı odaklı bütüncül beslenme hizmetleri sunuyor.',
   },
 ];
@@ -64,7 +64,7 @@ export const About: React.FC = () => {
     <>
       <SEO
         title="Hakkımda | Yalova Diyetisyen Ezgi Onaylı Küp"
-        description="İstanbul Gelişim Üniversitesi Beslenme ve Diyetetik mezunu Yalova Diyetisyen Ezgi Onaylı Küp: hastane, bariatrik cerrahi, sporcu beslenmesi ve Yalova kliniği deneyimi."
+        description="İstanbul Gelişim Üniversitesi Beslenme ve Diyetetik mezunu Yalova Diyetisyen Ezgi Onaylı Küp: hastane, bariatrik cerrahi, sporcu beslenmesi ve Yalova danışmanlık ofisi deneyimi."
         path="/hakkimda"
         type="profile"
         keywords="diyetisyen ezgi onaylı küp, yalova diyetisyen kimdir, istanbul gelişim üniversitesi beslenme ve diyetetik, yalova bariatrik cerrahi diyetisyeni, yeme davranışı diyetisyeni"
@@ -98,7 +98,7 @@ export const About: React.FC = () => {
           <div className="about-intro__img reveal">
             <img
               src={faceToFace}
-              alt="Diyetisyen Ezgi Onaylı Küp — Yalova Kliniği"
+              alt="Diyetisyen Ezgi Onaylı Küp — Yalova Danışmanlık Ofisi"
               className="about-intro__img-el"
               width={600}
               height={800}
@@ -124,7 +124,7 @@ export const About: React.FC = () => {
               Birlikte, sana iyi gelen seçimlerle güçlü bir dönüşüm yaratabiliriz.
             </p>
             <p style={{ marginTop: 'var(--space-4)' }}>
-              Yalova'daki kliniğimde yüz yüze çalışıyorum; aynı zamanda Türkiye'nin 
+              Yalova'daki ofisimde yüz yüze çalışıyorum; aynı zamanda Türkiye'nin 
               her yerinden danışanlara online görüşme imkânı sunuyorum.
             </p>
             <div style={{ display: 'flex', gap: 'var(--space-3)', marginTop: 'var(--space-8)', flexWrap: 'wrap' }}>
@@ -208,8 +208,9 @@ export const About: React.FC = () => {
             <p>
               <strong>Önemli Bilgi:</strong> Bu web sitesi, Sağlık Hizmetlerinde Tanıtım ve 
               Bilgilendirme Faaliyetleri Hakkında Yönetmelik kapsamında hazırlanmıştır. 
-              Sitedeki tüm içerikler genel bilgilendirme amaçlıdır ve bireysel tıbbi tavsiye 
-              niteliği taşımaz. Kişiye özel değerlendirme için lütfen uzman diyetisyen desteği alın.
+              Sitedeki tüm içerikler genel bilgilendirme amaçlıdır ve bireysel tıbbi tavsiye, 
+              tanı veya tedavi niteliği taşımaz. Kişiye özel değerlendirme için hekiminize ve 
+              diyetisyeninize başvurabilirsiniz.
             </p>
           </div>
         </div>

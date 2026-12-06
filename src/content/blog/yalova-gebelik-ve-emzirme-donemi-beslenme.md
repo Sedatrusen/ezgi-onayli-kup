@@ -26,6 +26,6 @@ Gebelik ve emzirme dönemi, hem annenin sağlığını korumak hem de bebeğin b
 
 ## Yalova'da Anne-Çocuk ve Gebelik Beslenme Danışmanlığı
 
-Yalova Merkez'deki (Bağlarbaşı, Life 226) kliniğimizde yüz yüze ya da evinizin konforunda görüntülü online görüşmelerle gebelik, emzirme ve anne-çocuk beslenmesi süreçlerinde kişiye özel takip desteği alabilirsiniz.
+Yalova Merkez'deki (Bağlarbaşı, Life 226) ofisimizde yüz yüze ya da evinizin konforunda görüntülü online görüşmelerle gebelik, emzirme ve anne-çocuk beslenmesi süreçlerinde kişiye özel takip desteği alabilirsiniz.
 
 *Bu içerik genel bilgilendirme amaçlıdır. Gebelik ve emzirme dönemindeki tüm beslenme düzenlemeleri kadın doğum hekiminizin takibiyle uyumlu planlanmalıdır.*

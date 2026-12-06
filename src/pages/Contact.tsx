@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, MessageCircle, ExternalLink, Clock } from 'lucide-react';
 import { SEO } from '../components/SEO';
 import { buildMedicalBusinessSchema, buildBreadcrumbSchema } from '../config/site';
@@ -37,7 +38,7 @@ export const Contact: React.FC = () => {
   return (
     <>
       <SEO
-        title="İletişim & Randevu — Yalova Diyetisyen Kliniği | Dyt. Ezgi Onaylı Küp"
+        title="İletişim & Randevu — Yalova Beslenme ve Diyet Ofisi | Dyt. Ezgi Onaylı Küp"
         description="Yalova Diyetisyen Ezgi Onaylı Küp iletişim ve randevu: Bağlarbaşı Mah. Başçılar Sok. No:1 Daire:9 (Life 226) Yalova Merkez. Telefon, WhatsApp ve online danışmanlık başvurusu."
         path="/iletisim"
         keywords="yalova diyetisyen randevu, yalova diyetisyen telefon, yalova diyetisyen adres, life 226 yalova diyetisyen, ezgi onaylı küp iletişim"
@@ -125,7 +126,7 @@ export const Contact: React.FC = () => {
             <div className="clinic-info">
               <h3 className="clinic-info__title">
                 <MapPin size={16} />
-                Klinik Bilgileri
+                Ofis Bilgileri
               </h3>
               <a
                 href="https://maps.google.com/?q=Ba%C4%9Flarba%C5%9F%C4%B1+Mahallesi+Ba%C5%9F%C3%A7%C4%B1lar+Sokak+No:1+Life+226+Yalova"
@@ -209,6 +210,14 @@ export const Contact: React.FC = () => {
                 <MessageCircle size={18} />
                 WhatsApp'ta Sohbeti Başlat
               </button>
+              <p style={{ fontSize: 'var(--text-xs)', color: 'var(--color-text-light)', lineHeight: 1.6 }}>
+                Bu form web sitesine veri kaydetmez; yalnızca cihazınızda WhatsApp mesajı başlatır.
+                Lütfen ön iletişim aşamasında özel nitelikli sağlık bilgisi paylaşmayınız. Detaylar için{' '}
+                <Link to="/kvkk/" style={{ color: 'var(--color-aqua-dark)', textDecoration: 'underline' }}>
+                  KVKK Aydınlatma Metni
+                </Link>
+                ’ni inceleyebilirsiniz.
+              </p>
             </form>
           </div>
         </div>

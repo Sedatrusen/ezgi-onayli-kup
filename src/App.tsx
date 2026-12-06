@@ -12,6 +12,8 @@ import { NutritionGuide } from './pages/NutritionGuide';
 import { BlogPost } from './pages/BlogPost';
 import { Contact } from './pages/Contact';
 import { KVKK } from './pages/KVKK';
+import { PrivacyPolicy } from './pages/PrivacyPolicy';
+import { CookiePolicy } from './pages/CookiePolicy';
 
 function NotFound() {
   return (
@@ -47,8 +49,8 @@ export function AppRoutes() {
         <Route path="/beslenme-rehberi/:slug" element={<BlogPost />} />
         <Route path="/iletisim" element={<Contact />} />
         <Route path="/kvkk" element={<KVKK />} />
-        <Route path="/gizlilik" element={<KVKK />} />
-        <Route path="/cerez" element={<KVKK />} />
+        <Route path="/gizlilik" element={<PrivacyPolicy />} />
+        <Route path="/cerez" element={<CookiePolicy />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </Layout>

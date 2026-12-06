@@ -32,4 +32,4 @@ Bu beslenme modelini destekleyen pek çok bilimsel çalışma mevcuttur. Kardiyo
 
 Akdeniz tipi beslenmenin en önemli özelliklerinden biri sürdürülebilirliğidir. Kısıtlayıcı bir diyet anlayışı yerine, zengin ve doyurucu bir beslenme kültürünü benimsemektedir.
 
-*Bu yazı genel bilgilendirme amaçlıdır. Kişiye özel beslenme planı için uzman diyetisyen desteği almanız önerilir.*
+*Bu yazı genel bilgilendirme amaçlıdır. Kişiye özel beslenme planı için diyetisyen desteği almanız önerilir.*

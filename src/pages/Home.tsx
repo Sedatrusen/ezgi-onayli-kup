@@ -34,7 +34,7 @@ const yalovaSpecialties = [
   },
   {
     title: 'Sporcu Beslenmesi & Vücut Analizi',
-    desc: 'Kas koruma, performans artışı ve Yalova kliniğinde düzenli antropometrik ölçüm.',
+    desc: 'Kas koruma, performans artışı ve Yalova ofisinde düzenli antropometrik ölçüm.',
     to: '/beslenme-rehberi/yalova-sporcu-beslenmesi-ve-vucut-analizi/',
   },
   {
@@ -44,7 +44,7 @@ const yalovaSpecialties = [
   },
   {
     title: 'Yalova Diyetisyen Seçimi & İlk Görüşme',
-    desc: 'Yalova Merkez kliniğimizde ilk değerlendirme, ölçüm ve kişiye özel süreç rehberi.',
+    desc: 'Yalova Merkez ofisimizde ilk değerlendirme, ölçüm ve kişiye özel süreç rehberi.',
     to: '/beslenme-rehberi/yalova-diyetisyen-secimi-ve-ilk-gorusme-rehberi/',
   },
   {
@@ -126,7 +126,7 @@ export const Home: React.FC = () => {
     <>
       <SEO
         title="Yalova Diyetisyen | Diyetisyen Ezgi Onaylı Küp — Beslenme & Sağlıklı Yaşam"
-        description="Yalova Merkez'de (Bağlarbaşı, Life 226) yüz yüze diyetisyen kliniği ve Türkiye geneli online beslenme danışmanlığı. Diyetisyen Ezgi Onaylı Küp ile sürdürülebilir kilo yönetimi ve yeme davranışı danışmanlığı."
+        description="Yalova Merkez'de (Bağlarbaşı, Life 226) yüz yüze beslenme ve diyet danışmanlık ofisi ve Türkiye geneli online diyetisyen hizmeti. Diyetisyen Ezgi Onaylı Küp ile sürdürülebilir kilo yönetimi ve yeme davranışı danışmanlığı."
         path="/"
         keywords="yalova diyetisyen, yalova merkez diyetisyen, yalova beslenme uzmanı, yalova yüz yüze diyetisyen, yalova kilo verme, diyetisyen ezgi onaylı küp, online diyetisyen, yeme davranışı danışmanlığı"
         schemas={[
@@ -183,7 +183,7 @@ export const Home: React.FC = () => {
             </h2>
 
             <p className="hero__subtitle text-center">
-              Yalova'daki kliniğimde yüz yüze,<br />
+              Yalova'daki ofisimde yüz yüze,<br />
               Türkiye'nin her yerinden online beslenme danışmanlığı.
             </p>
 
@@ -201,7 +201,7 @@ export const Home: React.FC = () => {
             <div className="hero-trust-bar">
               <div className="hero-trust-column">
                 <MapPin size={22} className="hero-trust-icon" />
-                <span>Yalova Kliniği</span>
+                <span>Yalova Ofisi</span>
               </div>
               <div className="hero-trust-divider"></div>
               <div className="hero-trust-column">
@@ -250,7 +250,7 @@ export const Home: React.FC = () => {
               <div className="about-preview__img-wrapper">
                 <img
                   src={faceToFace}
-                  alt="Yalova Diyetisyen Ezgi Onaylı Küp — Klinik ortamı"
+                  alt="Yalova Diyetisyen Ezgi Onaylı Küp — Danışmanlık ofisi"
                   className="about-preview__img"
                   width={600}
                   height={800}
@@ -335,7 +335,7 @@ export const Home: React.FC = () => {
               <div className="consulting-card__img">
                 <img
                   src={faceToFace}
-                  alt="Yüz yüze beslenme danışmanlığı — Yalova diyetisyen kliniği"
+                  alt="Yüz yüze beslenme danışmanlığı — Yalova danışmanlık ofisi"
                   width={600}
                   height={440}
                   style={{ objectPosition: 'center 72%' }}
@@ -344,7 +344,7 @@ export const Home: React.FC = () => {
                 />
               </div>
               <div className="consulting-card__body">
-                <span className="badge badge-sage">Yalova Kliniği</span>
+                <span className="badge badge-sage">Yalova Ofisi</span>
                 <h3>Yüz Yüze Danışmanlık</h3>
                 <ul className="checklist">
                   {['Kapsamlı kişisel değerlendirme', 'Ölçüm ve analiz', 'Kişiye özel beslenme programı', 'Düzenli takip ve motivasyon'].map(item => (
@@ -545,7 +545,7 @@ export const Home: React.FC = () => {
               <span className="insta-handle-sub">@diyetisyenezgionayli · Sağlık & Beslenme</span>
               <p className="insta-bio-text">
                 🌿 Yeme davranışında beden ve zihin bütünlüğü.<br />
-                📍 Yalova Kliniği & Online Danışmanlık<br />
+                📍 Yalova Ofisi & Online Danışmanlık<br />
                 🌱 Sürdürülebilir kilo yönetimi ve beslenme farkındalığı.
               </p>
               <a href="https://www.instagram.com/diyetisyenezgionayli/" target="_blank" rel="noopener noreferrer" className="insta-bio-url">
@@ -629,10 +629,10 @@ export const Home: React.FC = () => {
       <section className="section bg-white" aria-label="Sık Sorulan Sorular">
         <div className="container faq-container">
           <div className="section-header section-header--center reveal">
-            <div className="section-eyebrow">Yalova Kliniği & Online Danışmanlık</div>
+            <div className="section-eyebrow">Yalova Ofisi & Online Danışmanlık</div>
             <h2 className="section-title">Sık Sorulan <em>Sorular</em></h2>
             <p className="section-subtitle">
-              Yalova Merkez kliniğimizde yüz yüze beslenme danışmanlığı ve online diyetisyen süreci hakkında en çok merak edilenler.
+              Yalova Merkez ofisimizde yüz yüze beslenme danışmanlığı ve online diyetisyen süreci hakkında en çok merak edilenler.
             </p>
           </div>
 
@@ -650,26 +650,26 @@ export const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* ── YALOVA CLINIC LOCATION & SPECIALTIES (LOWER-PAGE LOCAL SEO) ── */}
-      <section className="section bg-cream-dark yalova-local-section" aria-label="Yalova Diyetisyen Kliniği ve Uzmanlık Alanları">
+      {/* ── YALOVA OFFICE LOCATION & SPECIALTIES (LOWER-PAGE LOCAL SEO) ── */}
+      <section className="section bg-cream-dark yalova-local-section" aria-label="Yalova Beslenme ve Diyet Danışmanlık Ofisi ve Çalışma Alanları">
         <div className="container">
           <div className="yalova-local-grid reveal">
             <div className="yalova-local-info">
-              <div className="section-eyebrow">Yalova Diyetisyen Kliniği</div>
+              <div className="section-eyebrow">Yalova Beslenme & Diyet Ofisi</div>
               <h2 className="section-title">
                 Yalova Merkez'de <em>Yüz Yüze</em> Beslenme Danışmanlığı
               </h2>
               <p className="yalova-local-desc">
                 İstanbul Gelişim Üniversitesi Beslenme ve Diyetetik mezunu, hastane ve klinik
                 deneyimine sahip <strong>Diyetisyen Ezgi Onaylı Küp</strong> olarak;
-                <strong> Yalova Merkez Bağlarbaşı Mahallesi (Life 226)</strong> kliniğimde yüz yüze,
+                <strong> Yalova Merkez Bağlarbaşı Mahallesi (Life 226)</strong> ofisimde yüz yüze,
                 Türkiye'nin her yerinden ise görüntülü online beslenme danışmanlığı sunuyorum.
               </p>
 
               <div className="yalova-address-card">
                 <MapPin size={18} className="yalova-address-icon" aria-hidden="true" />
                 <div>
-                  <strong>Yalova Merkez Kliniği (Life 226)</strong>
+                  <strong>Yalova Merkez Danışmanlık Ofisi (Life 226)</strong>
                   <p>{SITE_CONFIG.address.streetAddress}, {SITE_CONFIG.address.postalCode} Yalova</p>
                 </div>
               </div>

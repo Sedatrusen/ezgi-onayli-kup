@@ -155,7 +155,7 @@ export const GoogleReviews: React.FC = () => {
             Danışanlarımın <em>Yorumları</em>
           </h2>
           <p className="section-subtitle">
-            Yalova kliniğimizde yüz yüze ve online beslenme danışmanlığı alan danışanlarımızın
+            Yalova ofisimizde yüz yüze ve online beslenme danışmanlığı alan danışanlarımızın
             iletişim ve süreç deneyimine dair Google Haritalar yorumları.
           </p>
         </div>
@@ -174,7 +174,7 @@ export const GoogleReviews: React.FC = () => {
                 ))}
               </div>
               <p className="greviews-summary__count">
-                <strong>{data.reviewsCount}</strong> Google yorumu · Yalova Kliniği
+                <strong>{data.reviewsCount}</strong> Google yorumu · Yalova Ofisi
               </p>
             </div>
           </div>

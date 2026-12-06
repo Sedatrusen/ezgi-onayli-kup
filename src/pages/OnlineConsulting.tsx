@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { CheckCircle, Clock, MessageCircle } from 'lucide-react';
 import onlineConsulting from '../assets/online-consulting.webp';
 import { SEO } from '../components/SEO';
@@ -192,7 +193,7 @@ export const OnlineConsulting: React.FC = () => {
                 <textarea
                   id="online-message"
                   className="form-textarea"
-                  placeholder="Kilo verme/alma, sağlıklı beslenme, kronik rahatsızlık vb. durumunuzu kısaca yazabilirsiniz..."
+                  placeholder="Online danışmanlık süreci veya randevu talebiniz hakkında kısaca yazabilirsiniz..."
                   value={form.message}
                   onChange={e => setForm({ ...form, message: e.target.value })}
                   rows={4}
@@ -203,6 +204,14 @@ export const OnlineConsulting: React.FC = () => {
                 <MessageCircle size={18} />
                 WhatsApp'ta Başvuruyu Tamamla
               </button>
+              <p style={{ fontSize: 'var(--text-xs)', color: 'var(--color-text-light)', lineHeight: 1.6, marginTop: 'var(--space-3)' }}>
+                Bu form web sitesine veri kaydetmez; yalnızca cihazınızda WhatsApp sohbetini açar.
+                Ön bilgi aşamasında sağlık raporu/tahlil paylaşmayınız. Detaylar için{' '}
+                <Link to="/kvkk/" style={{ color: 'var(--color-aqua-dark)', textDecoration: 'underline' }}>
+                  KVKK Aydınlatma Metni
+                </Link>
+                ’ni inceleyebilirsiniz.
+              </p>
             </form>
           </div>
         </div>

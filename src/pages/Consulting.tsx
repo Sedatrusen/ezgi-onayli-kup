@@ -49,7 +49,7 @@ export const Consulting: React.FC = () => {
     <>
       <SEO
         title="Yalova Yüz Yüze & Online Diyetisyen Danışmanlığı | Dyt. Ezgi Onaylı Küp"
-        description="Yalova Merkez kliniğinde yüz yüze diyetisyen görüşmeleri (antropometrik ölçüm, kişiye özel beslenme programı) ve Türkiye genelinde online beslenme danışmanlığı."
+        description="Yalova Merkez danışmanlık ofisinde yüz yüze diyetisyen görüşmeleri (antropometrik ölçüm, kişiye özel beslenme programı) ve Türkiye genelinde online beslenme danışmanlığı."
         path="/danismanlik"
         keywords="yalova yüz yüze diyetisyen, yalova diyetisyen danışmanlık, yalova kilo yönetimi, kişiye özel beslenme programı yalova, online diyetisyen"
         schemas={[
@@ -77,7 +77,7 @@ export const Consulting: React.FC = () => {
             Yüz Yüze & <span style={{ color: 'var(--color-aqua-dark)', fontStyle: 'italic' }}>Online</span><br />Danışmanlık
           </h1>
           <p className="page-header__subtitle animate-fade-up animate-fade-up-delay-2">
-            Yalova'da klinik ortamında ya da Türkiye'nin herhangi bir şehrinden — 
+            Yalova'daki danışmanlık ofisinde ya da Türkiye'nin herhangi bir şehrinden — 
             seçim sizin.
           </p>
         </div>
@@ -89,7 +89,7 @@ export const Consulting: React.FC = () => {
           <div className="reveal">
             <img
               src={faceToFace}
-              alt="Yüz yüze danışmanlık — Yalova kliniği ortamı"
+              alt="Yüz yüze danışmanlık — Yalova danışmanlık ofisi"
               className="consulting-img"
               width={600}
               height={450}
@@ -100,13 +100,13 @@ export const Consulting: React.FC = () => {
           </div>
           <div className="reveal">
             <span className="badge badge-sage">
-              <MapPin size={11} /> Yalova Kliniği
+              <MapPin size={11} /> Yalova Ofisi
             </span>
             <h2 className="section-title" style={{ marginTop: 'var(--space-3)' }}>
               Yüz Yüze<br /><em>Danışmanlık</em>
             </h2>
             <p className="consulting-desc">
-              Yalova'daki kliniğimde gerçekleştirilen yüz yüze danışmanlık seanslarında, 
+              Yalova'daki danışmanlık ofisimde gerçekleştirilen yüz yüze seanslarda, 
               sizinle doğrudan, kişisel ve derinlemesine bir değerlendirme süreci yürütüyorum.
             </p>
             <ul className="feature-list">
@@ -142,7 +142,7 @@ export const Consulting: React.FC = () => {
             </h2>
             <p className="consulting-desc">
               Türkiye'nin herhangi bir şehrinde olsanız da, yoğun iş temponuzda 
-              kliniğe gidemesaniz de online görüşmeler aracılığıyla aynı kaliteli 
+              ofise gidemeseniz de online görüşmeler aracılığıyla aynı kaliteli 
               danışmanlık sürecini yaşayabilirsiniz.
             </p>
             <ul className="feature-list">
@@ -228,7 +228,7 @@ export const Consulting: React.FC = () => {
               <MapPin size={20} color="var(--color-aqua-dark)" />
               <div>
                 <strong>Yüz Yüze</strong>
-                <span>Yalova kliniğinde gerçekleştirilir.</span>
+                <span>Yalova ofisinde gerçekleştirilir.</span>
               </div>
             </div>
           </div>

@@ -1,8 +1,8 @@
-import React, { useEffect, useState } from 'react';
-import { BookOpen, Video, Users, Layers, Bell, ArrowRight } from 'lucide-react';
+import React, { useEffect } from 'react';
+import { BookOpen, Video, Users, Layers, Bell, ExternalLink } from 'lucide-react';
 import { academyProducts, categoryLabels } from '../data/academy';
 import { SEO } from '../components/SEO';
-import { buildBreadcrumbSchema } from '../config/site';
+import { SITE_CONFIG, buildBreadcrumbSchema } from '../config/site';
 
 const categoryIcons: Record<string, React.ReactNode> = {
   'rehber':  <BookOpen size={18} />,
@@ -21,9 +21,6 @@ const categoryColors: Record<string, string> = {
 };
 
 export const Academy: React.FC = () => {
-  const [email, setEmail] = useState('');
-  const [subscribed, setSubscribed] = useState(false);
-
   useEffect(() => {
     const els = document.querySelectorAll('.reveal');
     const obs = new IntersectionObserver(
@@ -35,11 +32,6 @@ export const Academy: React.FC = () => {
     els.forEach(el => obs.observe(el));
     return () => obs.disconnect();
   }, []);
-
-  const handleSubscribe = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubscribed(true);
-  };
 
   return (
     <>
@@ -99,8 +91,8 @@ export const Academy: React.FC = () => {
             <div className="section-eyebrow">İçerik Kataloğu</div>
             <h2 className="section-title">Yakında burada <em>olacaklar</em></h2>
             <p className="section-subtitle">
-              Şu anda hazırlık aşamasındaki içerikler. E-posta listesine katılarak 
-              yayınlandıklarında haberdar olun.
+              Şu anda hazırlık aşamasındaki içerikler. Yayınlandıklarında Instagram hesabımız
+              ve web sitemiz üzerinden duyurulacaktır.
             </p>
           </div>
 
@@ -158,42 +150,28 @@ export const Academy: React.FC = () => {
         </div>
       </section>
 
-      {/* ── EMAIL SUBSCRIBE ── */}
-      <section className="section academy-subscribe" aria-label="E-posta listesi">
+      {/* ── ANNOUNCEMENTS CTA (NO EMAIL COLLECTION) ── */}
+      <section className="section academy-subscribe" aria-label="Duyurular">
         <div className="container">
           <div className="academy-subscribe__inner reveal">
             <Bell size={32} color="var(--color-lemon)" />
             <h2 className="academy-subscribe__title">
-              İçerikler yayınlandığında<br />
-              <em>ilk sen haberdar ol.</em>
+              Yeni içerikler yayınlandığında<br />
+              <em>Instagram’dan haberdar ol.</em>
             </h2>
             <p className="academy-subscribe__desc">
-              E-posta listesine katıl, yeni içerikler ve eğitimler hakkında bildirim al.
+              E-posta listesi veya toplu mail gönderimi yapmıyoruz; yeni rehber ve eğitim
+              duyurularını resmi Instagram hesabımız üzerinden paylaşıyoruz.
             </p>
-            {subscribed ? (
-              <div className="subscribe-success">
-                <span>✓</span> Teşekkürler! Liste kaydınız alındı.
-              </div>
-            ) : (
-              <form onSubmit={handleSubscribe} className="subscribe-form">
-                <input
-                  type="email"
-                  className="form-input subscribe-input"
-                  placeholder="E-posta adresiniz"
-                  value={email}
-                  onChange={e => setEmail(e.target.value)}
-                  required
-                  id="academy-email-input"
-                  aria-label="E-posta adresi"
-                />
-                <button type="submit" className="btn btn-primary" id="academy-subscribe-btn">
-                  Abone Ol <ArrowRight size={16} />
-                </button>
-              </form>
-            )}
-            <p className="subscribe-note">
-              Spam göndermiyoruz. İstediğiniz zaman aboneliği iptal edebilirsiniz.
-            </p>
+            <a
+              href={SITE_CONFIG.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-primary btn--lg"
+              id="academy-instagram-btn"
+            >
+              {SITE_CONFIG.instagramHandle} Hesabını Takip Et <ExternalLink size={16} />
+            </a>
           </div>
         </div>
       </section>

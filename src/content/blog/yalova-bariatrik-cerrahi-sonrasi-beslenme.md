@@ -10,7 +10,7 @@ imageAlt: "Yalova bariatrik cerrahi sonrası beslenme ve diyetisyen takibi"
 keywords: "yalova bariatrik cerrahi diyetisyeni, yalova tüp mide beslenme, obezite cerrahisi sonrası diyetisyen, yalova diyetisyen"
 ---
 
-Obezite ve bariatrik cerrahi (tüp mide / sleeve gastrektomi, gastrik bypass vb.) sonrasında kalıcı ve sağlıklı sonuç elde etmenin en önemli belirleyicisi, ameliyat sonrası dönemin uzman bir **bariatrik cerrahi diyetisyeni** eşliğinde planlanmasıdır.
+Obezite ve bariatrik cerrahi (tüp mide / sleeve gastrektomi, gastrik bypass vb.) sonrasında kalıcı ve sağlıklı sonuç elde etmenin en önemli belirleyicisi, ameliyat sonrası dönemin bu alanda deneyimli bir **bariatrik cerrahi diyetisyeni** eşliğinde planlanmasıdır.
 
 ## Ameliyat Sonrası Aşamalı Beslenme Süreci
 
@@ -29,6 +29,6 @@ Bariatrik cerrahi sonrası mide hacmi küçüldüğü için beslenmeye belirli f
 
 ## Yalova'da Yüz Yüze ve Online Bariatrik Beslenme Takibi
 
-Hastane ve bariatrik cerrahi klinik deneyiminin ardından, **Yalova Merkez Bağlarbaşı (Life 226)** kliniğimizde yüz yüze ve Türkiye genelinde online olarak bariatrik cerrahi sonrası beslenme danışmanlığı sunuyoruz.
+Hastane ve bariatrik cerrahi deneyiminin ardından, **Yalova Merkez Bağlarbaşı (Life 226)** ofisimizde yüz yüze ve Türkiye genelinde online olarak bariatrik cerrahi sonrası beslenme danışmanlığı sunuyoruz.
 
-*Bu rehber genel bilgilendirme amaçlıdır. Ameliyat sonrası beslenme planınız mutlaka cerrahınız ve uzman diyetisyeniniz iş birliğinde kişiye özel hazırlanmalıdır.*
+*Bu rehber genel bilgilendirme amaçlıdır. Ameliyat sonrası beslenme planınız mutlaka cerrahınız ve diyetisyeniniz iş birliğinde kişiye özel hazırlanmalıdır.*

@@ -1,7 +1,7 @@
 ---
 title: "Yalova Sporcu Beslenmesi ve Vücut Analizi: Performans İçin Doğru Plan"
 slug: "yalova-sporcu-beslenmesi-ve-vucut-analizi"
-excerpt: "Düzenli spor yapanlar ve aktif yaşam sürenler için antrenman öncesi-sonrası beslenme, kas kütlesi koruma, yağ yakımı ve Yalova kliniğinde vücut kompozisyonu takibi."
+excerpt: "Düzenli spor yapanlar ve aktif yaşam sürenler için antrenman öncesi-sonrası beslenme, kas kütlesi koruma, yağ yakımı ve Yalova ofisinde vücut kompozisyonu takibi."
 category: "rehber"
 readTime: 5
 publishedAt: "2026-12-06"
@@ -18,8 +18,8 @@ keywords: "yalova sporcu diyetisyeni, yalova sporcu beslenmesi, vücut analizi y
 - **Kas koruyarak yağ yakımı:** Aşırı kalori kısıtlaması yerine hedefe uygun makro besin (protein, karbonhidrat, sağlıklı yağ) dengesi kurulur.
 - **Hidrasyon ve elektrolit dengesi:** Antrenman şiddetine ve ter kaybına göre günlük sıvı planı kişiye özel belirlenir.
 
-## Yalova Kliniğinde Antropometrik Ölçüm ve Takip
+## Yalova Ofisinde Antropometrik Ölçüm ve Takip
 
-Sadece tartıdaki toplam kilo değişimine değil; kas kütlesi, yağ oranı ve bölgesel değişimlere odaklanmak çok daha sağlıklı bir yol haritası sunar. **Yalova Merkez (Bağlarbaşı, Life 226)** kliniğimizde düzenli antropometrik ölçümlerle ilerlemenizi takip ediyor, spor programınıza göre beslenme planınızı güncelliyoruz.
+Sadece tartıdaki toplam kilo değişimine değil; kas kütlesi, yağ oranı ve bölgesel değişimlere odaklanmak çok daha sağlıklı bir yol haritası sunar. **Yalova Merkez (Bağlarbaşı, Life 226)** ofisimizde düzenli antropometrik ölçümlerle ilerlemenizi takip ediyor, spor programınıza göre beslenme planınızı güncelliyoruz.
 
 *Bu yazı genel bilgilendirme amaçlıdır. Kişiye özel sporcu beslenmesi planlaması için diyetisyen değerlendirmesi önerilir.*

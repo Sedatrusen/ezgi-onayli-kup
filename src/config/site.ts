@@ -119,9 +119,9 @@ export const SITE_CONFIG = {
 
 export const YALOVA_FAQS = [
   {
-    question: 'Yalova diyetisyen kliniğiniz nerede bulunuyor?',
+    question: 'Yalova beslenme ve diyet danışmanlık ofisiniz nerede bulunuyor?',
     answer:
-      "Kliniğimiz Yalova Merkez'de, Bağlarbaşı Mahallesi Başçılar Sokak No:1 Daire:9 (Life 226) adresinde yer almaktadır. Yalova Merkez'in yanı sıra Çiftlikköy, Çınarcık, Termal ve Altınova'dan kolayca ulaşım sağlanabilmektedir.",
+      "Danışmanlık ofisimiz Yalova Merkez'de, Bağlarbaşı Mahallesi Başçılar Sokak No:1 Daire:9 (Life 226) adresinde yer almaktadır. Yalova Merkez'in yanı sıra Çiftlikköy, Çınarcık, Termal ve Altınova'dan kolayca ulaşım sağlanabilmektedir.",
   },
   {
     question: "Yalova'da yüz yüze diyetisyen randevusu nasıl alabilirim?",
@@ -136,7 +136,7 @@ export const YALOVA_FAQS = [
   {
     question: 'Yalova dışından online diyetisyen danışmanlığı alabilir miyim?',
     answer:
-      "Evet. Yalova'daki kliniğimizde yüz yüze görüşmelerin yanı sıra Türkiye'nin her yerinden ve yurt dışından danışanlarla görüntülü online beslenme danışmanlığı, kişiye özel program hazırlama ve düzenli takip desteği sunuyoruz.",
+      "Evet. Yalova'daki danışmanlık ofisimizde yüz yüze görüşmelerin yanı sıra Türkiye'nin her yerinden ve yurt dışından danışanlarla görüntülü online beslenme danışmanlığı, kişiye özel program hazırlama ve düzenli takip desteği sunuyoruz.",
   },
   {
     question: 'Kısıtlayıcı diyet listeleri yerine nasıl bir yaklaşım uyguluyorsunuz?',
@@ -160,7 +160,7 @@ export function buildMedicalBusinessSchema() {
     '@context': 'https://schema.org',
     '@type': 'MedicalBusiness',
     '@id': `${SITE_URL}/#clinic`,
-    name: `${SITE_CONFIG.brandName} — Yalova Diyetisyen Kliniği`,
+    name: `${SITE_CONFIG.brandName} — Yalova Beslenme ve Diyet Danışmanlık Ofisi`,
     alternateName: ['Yalova Diyetisyen Ezgi Onaylı Küp', 'Dyt. Ezgi Onaylı Küp'],
     description:
       "Yalova Merkez'de (Bağlarbaşı, Life 226) yüz yüze beslenme danışmanlığı ve Türkiye genelinde online diyetisyen hizmeti. Yeme davranışında beden ve zihin bütünlüğü, sürdürülebilir kilo yönetimi.",
