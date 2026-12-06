@@ -13,12 +13,46 @@ import { blogPosts } from '../data/posts';
 import { SEO } from '../components/SEO';
 import { GoogleReviews } from '../components/GoogleReviews';
 import {
+  SITE_CONFIG,
   YALOVA_FAQS,
   buildMedicalBusinessSchema,
   buildPersonSchema,
   buildWebSiteSchema,
   buildFaqSchema,
 } from '../config/site';
+
+const yalovaSpecialties = [
+  {
+    title: 'Bariatrik & Obezite Cerrahisi Beslenmesi',
+    desc: 'Tüp mide ve obezite cerrahisi sonrası aşamalı beslenme ve uzun dönem takip.',
+    to: '/beslenme-rehberi/yalova-bariatrik-cerrahi-sonrasi-beslenme/',
+  },
+  {
+    title: 'Gebelik & Emzirme Dönemi Beslenmesi',
+    desc: 'Hamilelikte sağlıklı kilo takibi ve emzirme döneminde dengeli anne-çocuk beslenmesi.',
+    to: '/beslenme-rehberi/yalova-gebelik-ve-emzirme-donemi-beslenme/',
+  },
+  {
+    title: 'Sporcu Beslenmesi & Vücut Analizi',
+    desc: 'Kas koruma, performans artışı ve Yalova kliniğinde düzenli antropometrik ölçüm.',
+    to: '/beslenme-rehberi/yalova-sporcu-beslenmesi-ve-vucut-analizi/',
+  },
+  {
+    title: 'İnsülin Direnci & Sürdürülebilir Kilo Yönetimi',
+    desc: 'Kan şekeri dengesini destekleyen, yasaksız ve kalıcı kilo verme programları.',
+    to: '/beslenme-rehberi/yalova-insulin-direnci-ve-surdurulebilir-kilo-yonetimi/',
+  },
+  {
+    title: 'Yalova Diyetisyen Seçimi & İlk Görüşme',
+    desc: 'Yalova Merkez kliniğimizde ilk değerlendirme, ölçüm ve kişiye özel süreç rehberi.',
+    to: '/beslenme-rehberi/yalova-diyetisyen-secimi-ve-ilk-gorusme-rehberi/',
+  },
+  {
+    title: 'Yeme Davranışı & Mindful Eating',
+    desc: 'Duygusal yeme farkındalığı ve beslenmede beden-zihin bütünlüğü yaklaşımı.',
+    to: '/beslenme-rehberi/yeme-davranisi-nedir/',
+  },
+];
 
 const yalovaFaqs = YALOVA_FAQS;
 
@@ -612,6 +646,71 @@ export const Home: React.FC = () => {
                 <p className="faq-item__answer">{faq.answer}</p>
               </details>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── YALOVA CLINIC LOCATION & SPECIALTIES (LOWER-PAGE LOCAL SEO) ── */}
+      <section className="section bg-cream-dark yalova-local-section" aria-label="Yalova Diyetisyen Kliniği ve Uzmanlık Alanları">
+        <div className="container">
+          <div className="yalova-local-grid reveal">
+            <div className="yalova-local-info">
+              <div className="section-eyebrow">Yalova Diyetisyen Kliniği</div>
+              <h2 className="section-title">
+                Yalova Merkez'de <em>Yüz Yüze</em> Beslenme Danışmanlığı
+              </h2>
+              <p className="yalova-local-desc">
+                İstanbul Gelişim Üniversitesi Beslenme ve Diyetetik mezunu ve Yalova Özel Atakent
+                Hastanesi klinik deneyimine sahip <strong>Diyetisyen Ezgi Onaylı Küp</strong> olarak;
+                <strong> Yalova Merkez Bağlarbaşı Mahallesi (Life 226)</strong> kliniğimde yüz yüze,
+                Türkiye'nin her yerinden ise görüntülü online beslenme danışmanlığı sunuyorum.
+              </p>
+
+              <div className="yalova-address-card">
+                <MapPin size={18} className="yalova-address-icon" aria-hidden="true" />
+                <div>
+                  <strong>Yalova Merkez Kliniği (Life 226)</strong>
+                  <p>{SITE_CONFIG.address.streetAddress}, {SITE_CONFIG.address.postalCode} Yalova</p>
+                </div>
+              </div>
+
+              <div className="yalova-districts" aria-label="Hizmet verilen Yalova ilçeleri">
+                {SITE_CONFIG.areaServed.map((area) => (
+                  <span key={area} className="yalova-district-pill">
+                    {area}
+                  </span>
+                ))}
+              </div>
+
+              <div className="yalova-local-actions">
+                <a
+                  href={SITE_CONFIG.mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-secondary"
+                >
+                  <MapPin size={15} /> Haritada Yol Tarifi
+                </a>
+                <Link to="/danismanlik/" className="btn btn-sage">
+                  Yüz Yüze Danışmanlık <ArrowRight size={15} />
+                </Link>
+              </div>
+            </div>
+
+            <div className="yalova-specialties-col">
+              <h3 className="yalova-specialties-title">Yalova'da Çalışma Alanlarımız & Rehberler</h3>
+              <div className="yalova-specialties-list">
+                {yalovaSpecialties.map((item) => (
+                  <Link key={item.to} to={item.to} className="yalova-specialty-card">
+                    <div className="yalova-specialty-card__content">
+                      <strong>{item.title}</strong>
+                      <span>{item.desc}</span>
+                    </div>
+                    <ArrowRight size={16} className="yalova-specialty-card__arrow" aria-hidden="true" />
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -1915,6 +2014,135 @@ export const Home: React.FC = () => {
           color: var(--color-text-mid);
           font-size: var(--text-base);
           line-height: 1.7;
+        }
+
+        /* ── YALOVA LOCAL SEO SECTION ── */
+        .yalova-local-grid {
+          display: grid;
+          grid-template-columns: 1fr 1.1fr;
+          gap: var(--space-10);
+          align-items: start;
+        }
+
+        .yalova-local-desc {
+          color: var(--color-text-mid);
+          font-size: var(--text-base);
+          line-height: 1.75;
+          margin: var(--space-4) 0 var(--space-6);
+        }
+
+        .yalova-address-card {
+          display: flex;
+          align-items: flex-start;
+          gap: var(--space-3);
+          background: var(--color-white);
+          border: 1px solid var(--color-cream-border);
+          border-radius: var(--radius-lg);
+          padding: var(--space-4) var(--space-5);
+          margin-bottom: var(--space-5);
+        }
+
+        .yalova-address-icon {
+          color: var(--color-sage-dark);
+          flex-shrink: 0;
+          margin-top: 3px;
+        }
+
+        .yalova-address-card strong {
+          display: block;
+          font-size: var(--text-sm);
+          color: var(--color-text-dark);
+          margin-bottom: 2px;
+        }
+
+        .yalova-address-card p {
+          margin: 0;
+          font-size: var(--text-sm);
+          color: var(--color-text-mid);
+          line-height: 1.5;
+        }
+
+        .yalova-districts {
+          display: flex;
+          flex-wrap: wrap;
+          gap: var(--space-2);
+          margin-bottom: var(--space-6);
+        }
+
+        .yalova-district-pill {
+          display: inline-block;
+          padding: 5px 12px;
+          border-radius: var(--radius-full);
+          background: rgba(103, 130, 107, 0.1);
+          border: 1px solid rgba(103, 130, 107, 0.22);
+          color: var(--color-sage-dark);
+          font-size: var(--text-xs);
+          font-weight: 500;
+        }
+
+        .yalova-local-actions {
+          display: flex;
+          flex-wrap: wrap;
+          gap: var(--space-3);
+        }
+
+        .yalova-specialties-title {
+          font-family: var(--font-display);
+          font-size: var(--text-2xl);
+          font-weight: 600;
+          color: var(--color-text-dark);
+          margin-bottom: var(--space-4);
+        }
+
+        .yalova-specialties-list {
+          display: flex;
+          flex-direction: column;
+          gap: var(--space-3);
+        }
+
+        .yalova-specialty-card {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: var(--space-4);
+          background: var(--color-white);
+          border: 1px solid var(--color-cream-border);
+          border-radius: var(--radius-lg);
+          padding: var(--space-4) var(--space-5);
+          transition: border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+        }
+
+        .yalova-specialty-card:hover {
+          border-color: var(--color-sage);
+          transform: translateX(4px);
+          box-shadow: var(--shadow-sm);
+        }
+
+        .yalova-specialty-card__content strong {
+          display: block;
+          font-size: var(--text-sm);
+          font-weight: 600;
+          color: var(--color-text-dark);
+          margin-bottom: 2px;
+        }
+
+        .yalova-specialty-card__content span {
+          display: block;
+          font-size: var(--text-xs);
+          color: var(--color-text-mid);
+          line-height: 1.5;
+        }
+
+        .yalova-specialty-card__arrow {
+          color: var(--color-sage-dark);
+          flex-shrink: 0;
+        }
+
+        @media (max-width: 900px) {
+          .yalova-local-grid {
+            grid-template-columns: 1fr;
+            gap: var(--space-8);
+          }
         }
       `}</style>
     </>
