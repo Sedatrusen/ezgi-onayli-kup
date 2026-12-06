@@ -2,45 +2,69 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://diyetisyenezgionaylikup.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://diyetisyenezgionaylikup.com/hakkimda/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://diyetisyenezgionaylikup.com/danismanlik/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://diyetisyenezgionaylikup.com/online-danismanlik/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://diyetisyenezgionaylikup.com/iletisim/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://diyetisyenezgionaylikup.com/akademi/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://diyetisyenezgionaylikup.com/beslenme-rehberi/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://diyetisyenezgionaylikup.com/beslenme-rehberi/yalova-bariatrik-cerrahi-sonrasi-beslenme/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://diyetisyenezgionaylikup.com/beslenme-rehberi/yalova-gebelik-ve-emzirme-donemi-beslenme/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://diyetisyenezgionaylikup.com/beslenme-rehberi/yalova-insulin-direnci-ve-surdurulebilir-kilo-yonetimi/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://diyetisyenezgionaylikup.com/beslenme-rehberi/yalova-sporcu-beslenmesi-ve-vucut-analizi/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://diyetisyenezgionaylikup.com/beslenme-rehberi/yalova-diyetisyen-secimi-ve-ilk-gorusme-rehberi/</loc>
@@ -80,7 +104,7 @@
   </url>
   <url>
     <loc>https://diyetisyenezgionaylikup.com/kvkk/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
